@@ -3,288 +3,222 @@
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111827">
-<title>SURYA MP SARKARI KAAM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ff9933">
+<title>SURYA MP SARKARI KAAM | सरकारी सेवा पोर्टल</title>
+<meta name="description" content="मध्य प्रदेश एवं केंद्र सरकार की योजनाएं, सरकारी नौकरी, भर्ती, रिजल्ट, एडमिट कार्ड और ऑनलाइन सेवाएं।">
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;background:#f3f5fa;color:#172033}
-header{background:linear-gradient(120deg,#080d18,#252d3c,#80500b);color:white;padding:22px 14px;border-bottom:5px solid #facc15}
-.wrap{max-width:1200px;margin:auto}
-.brand{display:flex;align-items:center;gap:13px}
-.logo{width:57px;height:57px;background:linear-gradient(135deg,#fff176,#f59e0b);color:#111;border-radius:15px;display:grid;place-items:center;font-size:23px;font-weight:900}
-h1{font-size:clamp(21px,4vw,34px);color:#ffe36a;margin:0}
-.subtitle{font-size:13px;margin:5px 0;color:#eee}
-.notice{margin-top:15px;padding:11px;background:#ffffff16;border:1px solid #ffffff35;border-radius:10px;font-size:13px}
-main{max-width:1200px;margin:auto;padding:15px}
-.search{width:100%;padding:15px;border:2px solid #ddd;border-radius:12px;font-size:16px;margin:10px 0 17px;outline:none}
-.search:focus{border-color:#e9a500}
-.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
-.quick a{background:#111827;color:#ffe36a;text-align:center;padding:13px 5px;text-decoration:none;border-radius:11px;font-size:14px;font-weight:bold}
-.section{margin-top:27px;scroll-margin-top:15px}
-.heading{font-size:20px;font-weight:900;margin-bottom:13px;color:#111827}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:12px}
-.card{background:white;border-left:5px solid var(--c);border-radius:13px;padding:14px;box-shadow:0 3px 13px #0000000c;display:flex;flex-direction:column;min-height:142px}
-.card .top{display:flex;align-items:center;gap:9px}
-.icon{font-size:23px;background:#f1f5f9;border-radius:10px;padding:8px}
-.card h3{font-size:14px;margin:0}
-.card p{font-size:12px;color:#64748b;line-height:1.5}
-.card a{margin-top:auto;text-align:center;background:var(--c);color:#111;text-decoration:none;padding:10px;border-radius:8px;font-weight:bold;font-size:13px}
-.card a:active{transform:scale(.97)}
-footer{background:#111827;color:#ddd;text-align:center;padding:25px 12px;margin-top:30px;font-size:13px}
-footer strong{color:#ffe36a}
-#empty{display:none;text-align:center;padding:30px}
-@media(max-width:600px){
- .quick{grid-template-columns:repeat(2,1fr)}
- .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .card{padding:10px;min-height:150px}
- .card h3{font-size:12px}
- .card p{font-size:11px}
- .card a{font-size:11px;padding:9px 4px}
+body{
+ margin:0;
+ font-family:Arial,"Noto Sans Devanagari",sans-serif;
+ background:#f3f6fa;color:#202b3c;
 }
-@media(max-width:350px){.cards{grid-template-columns:1fr}}
+header{
+ background:linear-gradient(110deg,#ff9933,#fff 52%,#138808);
+ text-align:center;padding:20px 12px;
+ border-bottom:5px solid #123c78;
+}
+.logo{font-size:29px;font-weight:900;color:#102c60}
+.subtitle{font-size:14px;font-weight:bold}
+.flag{
+ height:9px;
+ background:linear-gradient(to bottom,#ff9933 33.33%,white 33.33%,white 66.66%,#138808 66.66%);
+}
+.hero{
+ background:linear-gradient(135deg,#091d40,#174c85,#101b32);
+ color:white;text-align:center;padding:22px 12px;
+}
+.hero h1{font-size:27px;margin:5px}
+.hero p{color:#ffe5a8}
+.fort{
+ width:100%;max-width:440px;height:160px;margin:15px auto 0;
+ display:block;
+}
+nav{
+ background:#102b53;padding:12px;
+ display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+ position:sticky;top:0;z-index:5;
+}
+nav a{
+ color:white;text-decoration:none;font-size:13px;
+ font-weight:bold;padding:8px 11px;border-radius:6px;
+ background:#244d7e;
+}
+.container{max-width:1100px;margin:auto;padding:15px}
+.heading{
+ text-align:center;color:#153c73;font-size:21px;
+ margin:24px 0 14px;font-weight:900;
+}
+.grid{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:12px;
+}
+.card{
+ background:white;border-radius:12px;padding:15px 10px;
+ text-align:center;box-shadow:0 2px 9px #00000012;
+ border-top:4px solid #ff9933;
+}
+.card a{
+ text-decoration:none;color:#183b68;font-weight:bold;
+ display:block;font-size:14px;
+}
+.symbol{font-size:27px;display:block;margin-bottom:8px}
+.live-section{
+ background:white;border-radius:12px;margin:12px 0;
+ padding:14px;box-shadow:0 2px 8px #00000012;
+ border-left:5px solid #138808;
+}
+.live-section h3{margin:0 0 12px;color:#153c73}
+.live-notice{
+ padding:10px 5px;border-bottom:1px solid #e5e9ef;
+ line-height:1.6;
+}
+.live-notice a{color:#174d91;text-decoration:none;font-weight:bold}
+.live-notice a:hover{text-decoration:underline}
+.tag{
+ display:inline-block;background:#d92323;color:white;
+ padding:3px 8px;border-radius:5px;font-size:11px;
+ margin-right:6px;
+}
+footer{
+ margin-top:30px;background:#102b53;color:white;
+ text-align:center;padding:22px 12px;line-height:1.8;
+}
+.small{font-size:12px;color:#d8e3f3}
+@media(min-width:650px){
+ .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .hero h1{font-size:36px}
+}
 </style>
 </head>
+
 <body>
 
+<div class="flag"></div>
+
 <header>
-<div class="wrap">
- <div class="brand">
-  <div class="logo">SM</div>
-  <div>
-   <h1>SURYA MP SARKARI KAAM</h1>
-   <div class="subtitle">मध्य प्रदेश एवं केंद्र सरकार की सभी मुख्य सेवाएँ</div>
-  </div>
- </div>
- <div class="notice">
-  🇮🇳 सरकारी योजनाएँ • ऑनलाइन आवेदन • प्रमाणपत्र • जमीन • कोर्ट • नौकरी
- </div>
-</div>
+ <div class="logo">🇮🇳 SURYA MP SARKARI KAAM</div>
+ <div class="subtitle">मध्य प्रदेश एवं भारत सरकार का डिजिटल सेवा पोर्टल</div>
+ <div>जनसेवा • रोजगार • सरकारी योजनाएं • ऑनलाइन सेवाएं</div>
 </header>
 
-<main>
-<input id="search" class="search" type="search"
-placeholder="🔎 यहाँ सेवा खोजें... PAN, आधार, खसरा, जाति, कोर्ट">
+<section class="hero">
+ <div style="font-size:35px">🇮🇳 अशोक चक्र 🇮🇳</div>
+ <h1>भारत सरकार एवं मध्य प्रदेश सरकार</h1>
+ <p>आपकी सरकारी सेवाएं, अब एक ही जगह</p>
 
-<div class="quick">
-<a href="#identity">🪪 पहचान कार्ड</a>
-<a href="#mp">🏛️ MP सेवाएँ</a>
-<a href="#land">🌾 जमीन रिकॉर्ड</a>
-<a href="#court">⚖️ कोर्ट केस</a>
-<a href="#jobs">🎓 नौकरी</a>
-<a href="#scheme">🇮🇳 योजनाएँ</a>
-<a href="#farmer">🚜 किसान</a>
-<a href="#other">📱 अन्य सेवाएँ</a>
+ <!-- लाल किले का SVG चित्र -->
+ <svg class="fort" viewBox="0 0 500 180" xmlns="http://www.w3.org/2000/svg">
+ <path fill="#c95a32" d="M30 160V80H65V55H90V80H130V45H160V80H195V60H225V80H275V60H305V80H340V45H370V80H410V55H435V80H470V160Z"/>
+ <path fill="#e69a54" d="M45 92H455V160H45Z"/>
+ <path fill="#7b3028" d="M105 110H395V160H105Z"/>
+ <path fill="#17385b" d="M220 160V118Q250 82 280 118V160Z"/>
+ <path fill="#f5d7a2" d="M65 100H95V160H65ZM405 100H435V160H405Z"/>
+ <g fill="#fff0ce">
+ <path d="M135 110H155V135H135ZM175 110H195V135H175ZM305 110H325V135H305ZM345 110H365V135H345Z"/>
+ <path d="M80 62V35H83V62ZM417 62V35H420V62Z"/>
+ </g>
+ <path d="M250 12V82" stroke="white" stroke-width="3"/>
+ <path d="M250 12L280 22L250 32Z" fill="#ff9933"/>
+ <path d="M250 32L280 42L250 52Z" fill="white"/>
+ <path d="M250 52L280 62L250 72Z" fill="#138808"/>
+ <path d="M20 160H480" stroke="#e8c18a" stroke-width="5"/>
+ </svg>
+ <div style="font-size:13px">लाल किला • नई दिल्ली • भारत</div>
+</section>
+
+<nav>
+ <a href="#home">🏠 होम</a>
+ <a href="#recruitment">💼 सरकारी भर्ती</a>
+ <a href="#schemes">🏛️ योजनाएं</a>
+ <a href="#services">🖥️ ऑनलाइन सेवाएं</a>
+ <a href="#results">📢 रिजल्ट</a>
+</nav>
+
+<main class="container" id="home">
+
+<h2 class="heading">🌟 महत्वपूर्ण सरकारी सेवाएं</h2>
+
+<div class="grid" id="services">
+ <div class="card"><span class="symbol">🪪</span><a href="https://uidai.gov.in/" target="_blank">आधार कार्ड सेवा</a></div>
+ <div class="card"><span class="symbol">💳</span><a href="https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html" target="_blank">पैन कार्ड आवेदन</a></div>
+ <div class="card"><span class="symbol">🗳️</span><a href="https://voters.eci.gov.in/" target="_blank">वोटर कार्ड</a></div>
+ <div class="card"><span class="symbol">👨‍👩‍👧</span><a href="https://samagra.gov.in/" target="_blank">समग्र ID</a></div>
+ <div class="card"><span class="symbol">🏥</span><a href="https://beneficiary.nha.gov.in/" target="_blank">आयुष्मान कार्ड</a></div>
+ <div class="card"><span class="symbol">🌾</span><a href="https://mpbhulekh.gov.in/" target="_blank">खसरा-खतौनी</a></div>
+ <div class="card"><span class="symbol">🏢</span><a href="https://mpedistrict.gov.in/" target="_blank">MP लोकसेवा</a></div>
+ <div class="card"><span class="symbol">💼</span><a href="https://nrega.nic.in/" target="_blank">मनरेगा जॉब कार्ड</a></div>
+ <div class="card"><span class="symbol">🏦</span><a href="https://pmkisan.gov.in/" target="_blank">PM किसान योजना</a></div>
+ <div class="card"><span class="symbol">📚</span><a href="https://scholarshipportal.mp.nic.in/" target="_blank">MP छात्रवृत्ति</a></div>
+ <div class="card"><span class="symbol">📋</span><a href="https://nfsa.gov.in/" target="_blank">राशन कार्ड सेवाएं</a></div>
+ <div class="card"><span class="symbol">🚘</span><a href="https://parivahan.gov.in/" target="_blank">ड्राइविंग लाइसेंस</a></div>
 </div>
 
-<div id="sections"></div>
-<div id="empty">कोई सेवा नहीं मिली। दूसरा नाम खोजें।</div>
+<h2 class="heading">🏛️ केंद्र सरकार की महत्वपूर्ण वेबसाइट</h2>
+<div class="grid">
+ <div class="card"><span class="symbol">🇮🇳</span><a href="https://www.india.gov.in/" target="_blank">National Portal</a></div>
+ <div class="card"><span class="symbol">📢</span><a href="https://pib.gov.in/" target="_blank">PIB सरकारी समाचार</a></div>
+ <div class="card"><span class="symbol">🎓</span><a href="https://www.ncs.gov.in/" target="_blank">National Career Service</a></div>
+ <div class="card"><span class="symbol">🏠</span><a href="https://pmaymis.gov.in/" target="_blank">PM आवास योजना</a></div>
+ <div class="card"><span class="symbol">💰</span><a href="https://www.myscheme.gov.in/" target="_blank">My Scheme Portal</a></div>
+ <div class="card"><span class="symbol">📖</span><a href="https://www.digilocker.gov.in/" target="_blank">DigiLocker</a></div>
+ <div class="card"><span class="symbol">🧑‍💻</span><a href="https://www.ugc.gov.in/" target="_blank">UGC</a></div>
+ <div class="card"><span class="symbol">🏛️</span><a href="https://upsc.gov.in/" target="_blank">UPSC</a></div>
+</div>
+
+<h2 class="heading">🏵️ मध्य प्रदेश सरकारी सेवाएं</h2>
+<div class="grid">
+ <div class="card"><span class="symbol">🏛️</span><a href="https://mp.gov.in/" target="_blank">MP Government</a></div>
+ <div class="card"><span class="symbol">👨‍💼</span><a href="https://esb.mp.gov.in/" target="_blank">MP कर्मचारी चयन मंडल</a></div>
+ <div class="card"><span class="symbol">📋</span><a href="https://mponline.gov.in/" target="_blank">MP Online</a></div>
+ <div class="card"><span class="symbol">📜</span><a href="https://mpbhulekh.gov.in/" target="_blank">भू-अभिलेख</a></div>
+ <div class="card"><span class="symbol">🏥</span><a href="https://ayushmanbharat.mp.gov.in/" target="_blank">MP स्वास्थ्य सेवाएं</a></div>
+ <div class="card"><span class="symbol">👨‍🎓</span><a href="https://hed.mponline.gov.in/" target="_blank">उच्च शिक्षा</a></div>
+ <div class="card"><span class="symbol">🚜</span><a href="https://farmer.mpdage.org/" target="_blank">किसान सेवाएं</a></div>
+ <div class="card"><span class="symbol">📑</span><a href="https://mpedistrict.gov.in/" target="_blank">ई-डिस्ट्रिक्ट</a></div>
+</div>
+
+<h2 class="heading">🔴 LIVE सरकारी अपडेट</h2>
+<div class="live-section" id="recruitment">
+ <h3>🔴 💼 सरकारी भर्ती नोटिफिकेशन</h3>
+ <div id="recruitmentBox">अपडेट लोड हो रहे हैं...</div>
+</div>
+
+<div class="live-section" id="schemes">
+ <h3>🟢 🏛️ केंद्र सरकार की नई योजनाएं</h3>
+ <div id="schemeBox">अपडेट लोड हो रहे हैं...</div>
+</div>
+
+<div class="live-section" id="admit">
+ <h3>🟠 🎫 Admit Card / प्रवेश पत्र</h3>
+ <div id="admitCardBox">अपडेट लोड हो रहे हैं...</div>
+</div>
+
+<div class="live-section" id="results">
+ <h3>🔵 📊 सरकारी Result / Merit List</h3>
+ <div id="resultBox">अपडेट लोड हो रहे हैं...</div>
+</div>
+
+<div class="live-section">
+ <h3>🟣 📝 Answer Key / उत्तर कुंजी</h3>
+ <div id="answerKeyBox">अपडेट लोड हो रहे हैं...</div>
+</div>
+
+<p id="lastUpdated" style="text-align:center;font-size:12px;color:#555">
+ अपडेट समय प्राप्त किया जा रहा है...
+</p>
+
 </main>
 
 <footer>
-<strong>★ SURYA MP SARKARI KAAM ★</strong>
-<p>आपकी सरकारी सेवाएँ, अब एक ही जगह</p>
-<p>यह एक निजी सूचना पोर्टल है, सरकारी वेबसाइट नहीं।</p>
+ <div style="font-size:24px">🇮🇳 SURYA MP SARKARI KAAM</div>
+ <div>डिजिटल भारत • डिजिटल मध्य प्रदेश</div>
+ <p class="small">यह एक निजी सूचना एवं लिंक पोर्टल है। यह किसी सरकारी विभाग की आधिकारिक वेबसाइट नहीं है। सभी सेवाएं संबंधित सरकारी वेबसाइटों पर उपलब्ध हैं।</p>
+ <p class="small">© 2026 SURYA MP SARKARI KAAM</p>
 </footer>
 
-<script>
-const data=[
-{
-id:"identity",title:"🪪 पहचान पत्र एवं जरूरी दस्तावेज",color:"#eab308",
-items:[
-["आधार कार्ड UIDAI","https://uidai.gov.in/","आधार सेवाएँ","🪪"],
-["My Aadhaar","https://myaadhaar.uidai.gov.in/","आधार डाउनलोड और अपडेट","🔐"],
-["PAN कार्ड","https://www.incometax.gov.in/iec/foportal/","PAN और आयकर सेवाएँ","💳"],
-["PAN आवेदन – Protean","https://www.protean-tinpan.com/","PAN आवेदन और सुधार","📄"],
-["वोटर कार्ड","https://voters.eci.gov.in/","नया कार्ड, सुधार, e-EPIC","🗳️"],
-["चुनाव आयोग","https://www.eci.gov.in/","निर्वाचन संबंधी जानकारी","🇮🇳"],
-["समग्र ID","https://samagra.gov.in/","परिवार और सदस्य ID","👨‍👩‍👧"],
-["समग्र SPR","https://spr.samagra.gov.in/","समग्र जनसंख्या रजिस्टर","👥"],
-["जाति प्रमाणपत्र पोर्टल","https://praman.samagra.gov.in/","जाति प्रमाणपत्र संबंधी पोर्टल","📜"],
-["आयुष्मान कार्ड","https://beneficiary.nha.gov.in/","आयुष्मान लाभार्थी पोर्टल","🏥"],
-["आयुष्मान भारत","https://nha.gov.in/","स्वास्थ्य योजना","❤️"],
-["राशन कार्ड","https://nfsa.gov.in/","राष्ट्रीय खाद्य सुरक्षा","🍚"],
-["राशन मित्र MP","https://rationmitra.nic.in/","मध्य प्रदेश राशन सेवाएँ","🌾"],
-["DigiLocker","https://www.digilocker.gov.in/","डिजिटल दस्तावेज","📁"],
-["पासपोर्ट","https://www.passportindia.gov.in/","पासपोर्ट आवेदन","🛂"]
-]},
-{
-id:"mp",title:"🏛️ मध्य प्रदेश लोकसेवा एवं प्रमाणपत्र",color:"#0d9488",
-items:[
-["MP लोकसेवा","https://mpedistrict.gov.in/MPL/Home.aspx","लोकसेवा आवेदन","🏛️"],
-["MPOnline","https://www.mponline.gov.in/portal/","MP ऑनलाइन सेवाएँ","💻"],
-["MP सरकार","https://www.mp.gov.in/","मध्य प्रदेश शासन","🏢"],
-["MP जिला पोर्टल","https://mpdistricts.nic.in/","जिले की सरकारी वेबसाइट","📍"],
-["आय प्रमाणपत्र","https://mpedistrict.gov.in/MPL/Home.aspx","आय प्रमाणपत्र सेवा","💰"],
-["निवास प्रमाणपत्र","https://mpedistrict.gov.in/MPL/Home.aspx","मूल निवासी प्रमाणपत्र","🏠"],
-["जाति प्रमाणपत्र","https://mpedistrict.gov.in/MPL/Home.aspx","जाति प्रमाणपत्र आवेदन","📜"],
-["जन्म प्रमाणपत्र","https://crsorgi.gov.in/","जन्म पंजीयन","👶"],
-["मृत्यु प्रमाणपत्र","https://crsorgi.gov.in/","मृत्यु पंजीयन","🕯️"],
-["विवाह पंजीयन","https://www.mponline.gov.in/portal/","विवाह सेवाएँ","💍"],
-["RCMS राजस्व केस","https://rcms.mponline.gov.in/","राजस्व न्यायालय","⚖️"],
-["CM हेल्पलाइन 181","https://cmhelpline.mp.gov.in/","शिकायत और स्थिति","☎️"],
-["MP जनसंपर्क","https://www.mpinfo.org/","सरकारी समाचार","📰"],
-["MP ई-टेंडर","https://mptenders.gov.in/","सरकारी टेंडर","📑"],
-["MP कोषालय","https://www.mptreasury.org/","कोषालय सेवाएँ","🏦"],
-["संबल योजना","https://sambal.mp.gov.in/","मुख्यमंत्री जनकल्याण योजना","🤝"],
-["MP पेंशन","https://socialsecurity.mp.gov.in/","सामाजिक सुरक्षा पेंशन","👴"]
-]},
-{
-id:"land",title:"🌾 खसरा, खतौनी एवं जमीन संबंधी सेवाएँ",color:"#16a34a",
-items:[
-["MP भू-अभिलेख","https://mpbhulekh.gov.in/","खसरा, खतौनी, B-1","🌾"],
-["भू-नक्शा","https://mpbhulekh.gov.in/viewBhuNaksha.do","जमीन का नक्शा","🗺️"],
-["WebGIS MP","https://webgis2.mpbhulekh.gov.in/#/home/","भूमि GIS रिकॉर्ड","📐"],
-["RCMS राजस्व केस","https://rcms.mponline.gov.in/","राजस्व प्रकरण","⚖️"],
-["SAARA MP","https://saara.mp.gov.in/","राजस्व प्रशासन","📃"],
-["MP ई-जिला","https://mpedistrict.gov.in/MPL/Home.aspx","राजस्व सेवाएँ","📄"],
-["किसान पंजीयन","https://farmer.mpdage.org/","किसान सेवाएँ","🚜"],
-["PM किसान","https://pmkisan.gov.in/","किस्त और e-KYC","🌱"],
-["फसल बीमा","https://pmfby.gov.in/","फसल बीमा योजना","🌦️"],
-["ई-नाम मंडी","https://enam.gov.in/","राष्ट्रीय कृषि बाजार","🧺"],
-["ई-उपार्जन","https://mpeuparjan.nic.in/","फसल उपार्जन जानकारी","🌾"]
-]},
-{
-id:"court",title:"⚖️ कोर्ट एवं केस स्टेटस",color:"#7c3aed",
-items:[
-["MP हाई कोर्ट","https://mphc.gov.in/","मध्य प्रदेश उच्च न्यायालय","🏛️"],
-["MP हाई कोर्ट हिंदी","https://mphc.gov.in/hi","हिंदी वेबसाइट","📜"],
-["eCourts जिला न्यायालय","https://ecourts.gov.in/","जिला न्यायालय","⚖️"],
-["eCourts केस सर्च","https://services.ecourts.gov.in/","CNR और केस नंबर से खोजें","🔎"],
-["सुप्रीम कोर्ट","https://www.sci.gov.in/","सुप्रीम कोर्ट ऑफ इंडिया","🇮🇳"],
-["NALSA कानूनी सहायता","https://nalsa.gov.in/","मुफ्त कानूनी सहायता","🤝"],
-["MP विधिक सेवा प्राधिकरण","https://mpslsa.gov.in/","लोक अदालत और कानूनी सहायता","📚"],
-["MP लोकायुक्त","https://mplokayukt.nic.in/","लोकायुक्त कार्यालय","⚖️"]
-]},
-{
-id:"jobs",title:"🎓 सरकारी नौकरी, परीक्षा एवं शिक्षा",color:"#2563eb",
-items:[
-["MPESB","https://esb.mp.gov.in/","सरकारी भर्ती और परीक्षा","🧑‍💼"],
-["MPPSC","https://mppsc.mp.gov.in/","राज्य लोक सेवा आयोग","🏅"],
-["MP रोजगार","https://mprojgar.gov.in/","रोजगार पंजीयन","💼"],
-["National Career Service","https://www.ncs.gov.in/","राष्ट्रीय रोजगार पोर्टल","🔍"],
-["MP बोर्ड","https://mpbse.nic.in/","10वीं और 12वीं","📚"],
-["MP रिजल्ट","https://mpresults.nic.in/","परीक्षा परिणाम","📝"],
-["शिक्षा पोर्टल","https://educationportal.mp.gov.in/","स्कूल शिक्षा","🏫"],
-["MP छात्रवृत्ति","https://scholarshipportal.mp.nic.in/","छात्रवृत्ति आवेदन","🎓"],
-["National Scholarship","https://scholarships.gov.in/","राष्ट्रीय छात्रवृत्ति","🎒"],
-["AISHE","https://aishe.gov.in/","उच्च शिक्षा","🏛️"]
-]},
-{
-id:"scheme",title:"🇮🇳 केंद्र सरकार की योजनाएँ",color:"#ea580c",
-items:[
-["भारत सरकार पोर्टल","https://www.india.gov.in/","सभी सरकारी सेवाएँ","🇮🇳"],
-["UMANG","https://web.umang.gov.in/","कई सेवाएँ एक जगह","📱"],
-["My Scheme","https://www.myscheme.gov.in/","सरकारी योजनाएँ खोजें","🎯"],
-["मनरेगा जॉब कार्ड","https://nrega.dord.gov.in/","जॉब कार्ड और कार्य","🛠️"],
-["PM आवास ग्रामीण","https://pmayg.nic.in/","ग्रामीण आवास","🏡"],
-["PM आवास शहरी","https://pmay-urban.gov.in/","शहरी आवास","🏙️"],
-["EPFO","https://www.epfindia.gov.in/","PF और पेंशन","🏦"],
-["ESIC","https://www.esic.gov.in/","कर्मचारी बीमा","🩺"],
-["NSAP पेंशन","https://nsap.nic.in/","राष्ट्रीय पेंशन योजनाएँ","👵"],
-["उज्ज्वला योजना","https://www.pmuy.gov.in/","गैस कनेक्शन","🔥"],
-["जन धन योजना","https://pmjdy.gov.in/","बैंकिंग योजना","🏧"],
-["DBT भारत","https://dbtbharat.gov.in/","सरकारी सहायता भुगतान","💸"],
-["डाक विभाग","https://www.indiapost.gov.in/","डाक सेवाएँ","📮"],
-["RTI ऑनलाइन","https://rtionline.gov.in/","सूचना का अधिकार","📃"],
-["CPGRAMS शिकायत","https://pgportal.gov.in/","केंद्र सरकार शिकायत","📢"]
-]},
-{
-id:"farmer",title:"🚜 किसान एवं कृषि सेवाएँ",color:"#65a30d",
-items:[
-["कृषि विभाग MP","https://mp.gov.in/","मध्य प्रदेश शासन और विभाग","🌱"],
-["PM किसान","https://pmkisan.gov.in/","किसान सम्मान निधि","🌾"],
-["फसल बीमा","https://pmfby.gov.in/","प्रधानमंत्री फसल बीमा","🌦️"],
-["e-NAM","https://enam.gov.in/","राष्ट्रीय कृषि बाजार","🧺"],
-["Agmarknet","https://agmarknet.gov.in/","मंडी भाव जानकारी","📊"],
-["किसान कॉल सेंटर","https://dackkms.gov.in/","कृषि सलाह और जानकारी","☎️"]
-]},
-{
-id:"other",title:"📱 अन्य महत्वपूर्ण सरकारी सेवाएँ",color:"#db2777",
-items:[
-["परिवहन Parivahan","https://parivahan.gov.in/","वाहन और लाइसेंस","🚗"],
-["VAHAN","https://vahan.parivahan.gov.in/","वाहन पंजीयन सेवाएँ","🚘"],
-["SARATHI","https://sarathi.parivahan.gov.in/","ड्राइविंग लाइसेंस","🪪"],
-["उपभोक्ता हेल्पलाइन","https://consumerhelpline.gov.in/","उपभोक्ता शिकायत","📞"],
-["मध्य प्रदेश पुलिस","https://mp.mppolice.gov.in/","पुलिस विभाग","🚔"],
-["MP पर्यटन","https://www.mptourism.com/","पर्यटन जानकारी","🏞️"],
-["MP टैक्स","https://mptax.mp.gov.in/","कर विभाग","🧾"],
-["MP टेंडर","https://mptenders.gov.in/","निविदा सेवाएँ","📑"],
-["MP विधानसभा","https://mpvidhansabha.nic.in/","विधानसभा","🏛️"],
-["MyGov India","https://www.mygov.in/","नागरिक भागीदारी","🤝"]
-]}
-];
-
-const root=document.getElementById("sections");
-const search=document.getElementById("search");
-const empty=document.getElementById("empty");
-
-function render(q=""){
- root.innerHTML="";
- let count=0;
- const query=q.toLowerCase().trim();
-
- data.forEach(group=>{
-  const items=group.items.filter(item=>
-   item.join(" ").toLowerCase().includes(query)
-  );
-  if(!items.length)return;
-  count+=items.length;
-
-  const section=document.createElement("section");
-  section.className="section";
-  section.id=group.id;
-
-  const heading=document.createElement("div");
-  heading.className="heading";
-  heading.textContent=group.title+" ("+items.length+")";
-  section.appendChild(heading);
-
-  const cards=document.createElement("div");
-  cards.className="cards";
-
-  items.forEach(item=>{
-   const [name,url,desc,emoji]=item;
-   const card=document.createElement("article");
-   card.className="card";
-   card.style.setProperty("--c",group.color);
-
-   const top=document.createElement("div");
-   top.className="top";
-
-   const icon=document.createElement("span");
-   icon.className="icon";
-   icon.textContent=emoji;
-
-   const title=document.createElement("h3");
-   title.textContent=name;
-
-   top.append(icon,title);
-   card.append(top);
-
-   const p=document.createElement("p");
-   p.textContent=desc;
-   card.append(p);
-
-   const link=document.createElement("a");
-   link.href=url;
-   link.target="_blank";
-   link.rel="noopener noreferrer";
-   link.textContent="सरकारी पोर्टल खोलें ↗";
-   card.append(link);
-
-   cards.append(card);
-  });
-
-  section.append(cards);
-  root.append(section);
- });
-
- empty.style.display=count?"none":"block";
-}
-
-search.addEventListener("input",e=>render(e.target.value));
-render();
-</script>
+<script src="js/live-updates.js"></script>
 </body>
 </html>
