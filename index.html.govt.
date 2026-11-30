@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#075b38">
+<title>SURYA MP SARKARI KAAM | सरकारी सेवाएँ, योजनाएँ और भर्ती</title>
+<style>
+:root{--green:#087443;--dark:#063d2a;--saffron:#ff8a20;--blue:#1558a6;--red:#c62828;--gold:#ffd45a;--bg:#f3f7f5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;color:#18251f}
+a{color:inherit;text-decoration:none}.topline{height:7px;background:linear-gradient(90deg,#ff8a20 0 33.33%,#fff 33.33% 66.66%,#13864c 66.66%)}
+header{background:linear-gradient(120deg,#063d2a,#087443 60%,#0b5792);color:white;padding:18px 4%;box-shadow:0 5px 18px #0002}
+.brand{display:flex;align-items:center;gap:14px}.logo{width:62px;height:62px;border-radius:18px;background:linear-gradient(145deg,#fff,#ffe6b7);color:#075b38;display:grid;place-items:center;font-size:27px;font-weight:900;border:3px solid #ffbf50;box-shadow:0 3px 10px #0003}
+h1{font-size:clamp(21px,4vw,34px);margin:0;font-weight:900;letter-spacing:.3px}.tag{margin:4px 0 0;color:#e4fff0;font-size:13px}
+.clockrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}.clock{background:#042f25;color:#fff;border:1px solid #ffffff55;border-radius:12px;padding:10px 15px;min-width:170px}.clock strong{font-size:23px;letter-spacing:1px;color:#ffe08a}.clock small{display:block;color:#d5f7e4}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:12px 4%;background:#fff;box-shadow:0 2px 9px #0001;position:sticky;top:0;z-index:5}nav a{font-size:13px;font-weight:750;padding:9px 13px;border-radius:20px;background:#e8f4ed;color:#075b38}
+.wrap{max-width:1180px;margin:auto;padding:18px 4%}.ticker{display:flex;align-items:center;gap:0;background:#fff;border-radius:13px;overflow:hidden;box-shadow:0 3px 14px #173b2818;border:1px solid #e5eae6;margin-bottom:18px}.ticker b{background:#c62828;color:#fff;padding:14px 16px;white-space:nowrap}.ticker marquee{padding:12px;color:#8a1e1e;font-weight:750}.ticker a{text-decoration:underline;margin:0 18px}
+.hero{background:linear-gradient(120deg,#fff4e5,#e7f8ed);border:1px solid #f3d8b8;border-radius:18px;padding:20px;margin-bottom:20px}.hero h2{margin:0 0 7px;color:#075b38}.hero p{margin:0;color:#43564b;line-height:1.6}
+.section-title{display:flex;align-items:center;gap:10px;margin:24px 0 12px;color:#073e2a;font-size:21px}.section-title:after{content:"";height:2px;background:#d3e8da;flex:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:13px}.tile{background:#fff;border-radius:15px;padding:16px;border:1px solid #e6ece8;box-shadow:0 3px 12px #173b2810;transition:.18s;min-height:116px;display:flex;flex-direction:column;gap:8px}.tile:hover{transform:translateY(-3px);box-shadow:0 8px 20px #173b2820}.tile .ico{font-size:25px}.tile strong{font-size:15px;color:#173c2b}.tile small{color:#65746b;line-height:1.4}.tile em{font-style:normal;font-size:11px;font-weight:800;color:#17663e;margin-top:auto}
+.green{border-top:4px solid #16864d}.orange{border-top:4px solid #ff922b}.blue{border-top:4px solid #2876c7}.purple{border-top:4px solid #8054b7}.red{border-top:4px solid #ce4747}
+.notice{background:#fff;border-radius:15px;padding:17px;border:1px solid #e6ece8}.notice li{margin:9px 0;line-height:1.5}.notice a{color:#075b9b;text-decoration:underline;font-weight:700}
+footer{background:#073d2a;color:#e7fff0;padding:24px 4%;margin-top:28px;text-align:center;font-size:13px}footer p{margin:6px}
+.pill{display:inline-block;background:#fff0d9;color:#934800;padding:4px 9px;border-radius:20px;font-size:11px;font-weight:800}
+@media(max-width:600px){.ticker{align-items:stretch}.ticker b{font-size:12px;padding:12px 9px}.clock{flex:1}.wrap{padding:14px 3%}.tile{min-height:100px}}
+</style></head>
+<body><div class="topline"></div>
+<header><div class="brand"><div class="logo">☀</div><div><h1>SURYA MP SARKARI KAAM</h1><p class="tag">मध्य प्रदेश एवं भारत सरकार की योजनाएँ • सरकारी सेवाएँ • रोजगार समाचार</p></div></div>
+<div class="clockrow"><div class="clock"><strong id="time">--:--:--</strong><small>🕒 भारत का लाइव समय (IST)</small></div><div class="clock"><strong id="daydate">--</strong><small>📅 दिन और तारीख</small></div><div class="clock"><strong id="month">--</strong><small>🗓️ कैलेंडर माह</small></div></div></header>
+<nav><a href="#yojana">🏠 योजनाएँ</a><a href="#bharti">💼 नौकरी/भर्ती</a><a href="#mp">🏛️ MP सेवाएँ</a><a href="#central">🇮🇳 केंद्र सेवाएँ</a><a href="#bhind">📍 भिंड–लहार</a><a href="#notice">🔔 नोटिफिकेशन</a></nav>
+<main class="wrap">
+<div class="ticker"><b>🔴 LIVE UPDATE LINKS</b><marquee id="ticker" behavior="scroll" direction="left" scrollamount="5"><a href="https://iforms.mponline.gov.in/" target="_blank">MP भर्ती एवं आवेदन</a> • <a href="https://esb.mp.gov.in/Hindi/h_home_n.html" target="_blank">MPESB नवीन सूचनाएँ</a> • <a href="https://employmentnews.gov.in/NewEmp/Home.aspx" target="_blank">Employment News</a> • <a href="https://pmayg.dord.gov.in/" target="_blank">PMAY-G ग्रामीण आवास</a></marquee></div>
+<section class="hero"><span class="pill">नागरिक सुविधा पोर्टल</span><h2>सरकारी काम की जरूरी वेबसाइटें — एक ही जगह</h2><p>योजना, आवेदन, भर्ती, परीक्षा, प्रमाण-पत्र और भूमि रिकॉर्ड के लिए नीचे दिए गए आधिकारिक पोर्टल खोलें। आवेदन करने से पहले मूल विभाग की अधिसूचना, पात्रता, शुल्क और अंतिम तिथि जरूर जाँचें।</p></section>
+<h2 class="section-title" id="yojana">🏠 प्रधानमंत्री एवं सरकारी योजनाएँ</h2><div class="grid">
+<a class="tile orange" href="https://pmayg.dord.gov.in/" target="_blank"><span class="ico">🏡</span><strong>PM आवास योजना ग्रामीण</strong><small>आधिकारिक PMAY-G पोर्टल</small><em>सरकारी वेबसाइट खोलें ↗</em></a>
+<a class="tile green" href="https://pmaymis.gov.in/" target="_blank"><span class="ico">🏢</span><strong>PM आवास योजना शहरी</strong><small>शहरी आवास मिशन</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile blue" href="https://pmkisan.gov.in/" target="_blank"><span class="ico">🌾</span><strong>PM किसान सम्मान निधि</strong><small>किस्त, स्थिति और e-KYC</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile purple" href="https://nrega.nic.in/" target="_blank"><span class="ico">👷</span><strong>मनरेगा / जॉब कार्ड</strong><small>ग्रामीण रोजगार एवं जॉब कार्ड</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile orange" href="https://beneficiary.nha.gov.in/" target="_blank"><span class="ico">🏥</span><strong>आयुष्मान भारत कार्ड</strong><small>लाभार्थी पोर्टल</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile green" href="https://www.myscheme.gov.in/" target="_blank"><span class="ico">📚</span><strong>MyScheme — सभी योजनाएँ</strong><small>पात्रता अनुसार सरकारी योजनाएँ खोजें</small><em>आधिकारिक पोर्टल ↗</em></a>
+</div>
+<h2 class="section-title" id="bharti">💼 नौकरी, भर्ती, फॉर्म और रिजल्ट</h2><div class="grid">
+<a class="tile red" href="https://esb.mp.gov.in/Hindi/h_home_n.html" target="_blank"><span class="ico">📝</span><strong>MP कर्मचारी चयन मंडल (ESB)</strong><small>नोटिफिकेशन, एडमिट कार्ड, रिजल्ट</small><em>नवीन अपडेट ↗</em></a>
+<a class="tile orange" href="https://iforms.mponline.gov.in/" target="_blank"><span class="ico">📋</span><strong>MPOnline भर्ती आवेदन</strong><small>मध्य प्रदेश की ऑनलाइन भर्तियाँ</small><em>फॉर्म एवं नोटिस ↗</em></a>
+<a class="tile blue" href="https://chayan.mponline.gov.in/" target="_blank"><span class="ico">🏛️</span><strong>MP चयन पोर्टल</strong><small>विभागीय भर्ती सेवाएँ</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile green" href="https://employmentnews.gov.in/NewEmp/Home.aspx" target="_blank"><span class="ico">📰</span><strong>Employment News</strong><small>भारत सरकार का रोजगार समाचार</small><em>नौकरी अपडेट ↗</em></a>
+<a class="tile purple" href="https://www.upsc.gov.in/" target="_blank"><span class="ico">🎓</span><strong>UPSC</strong><small>परीक्षा, भर्ती और परिणाम</small><em>आधिकारिक वेबसाइट ↗</em></a>
+<a class="tile red" href="https://ssc.gov.in/" target="_blank"><span class="ico">📑</span><strong>SSC</strong><small>केंद्र सरकार की कर्मचारी भर्ती</small><em>आधिकारिक वेबसाइट ↗</em></a>
+<a class="tile orange" href="https://www.ibps.in/" target="_blank"><span class="ico">🏦</span><strong>IBPS बैंक भर्ती</strong><small>बैंकिंग परीक्षा एवं आवेदन</small><em>आधिकारिक वेबसाइट ↗</em></a>
+<a class="tile blue" href="https://ncs.gov.in/" target="_blank"><span class="ico">🤝</span><strong>National Career Service</strong><small>नौकरी खोजें और रोजगार सेवाएँ</small><em>आधिकारिक पोर्टल ↗</em></a>
+</div>
+<h2 class="section-title" id="mp">🏛️ मध्य प्रदेश सरकारी सेवाएँ</h2><div class="grid">
+<a class="tile green" href="https://www.mponline.gov.in/portal/" target="_blank"><span class="ico">🌐</span><strong>MPOnline नागरिक सेवाएँ</strong><small>आवेदन, प्रमाण-पत्र, भुगतान</small><em>सरकारी सेवा पोर्टल ↗</em></a>
+<a class="tile blue" href="https://mpbhulekh.gov.in/" target="_blank"><span class="ico">🗺️</span><strong>MP भू-अभिलेख</strong><small>खसरा, खतौनी और भूमि रिकॉर्ड</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile orange" href="https://www.mpbhuabhilekh.nic.in/bhunaksha/" target="_blank"><span class="ico">📐</span><strong>भू-नक्शा MP</strong><small>जमीन का नक्शा</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile purple" href="https://samagra.gov.in/" target="_blank"><span class="ico">🪪</span><strong>समग्र पोर्टल</strong><small>समग्र ID एवं परिवार सेवाएँ</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile red" href="https://scholarshipportal.mp.nic.in/" target="_blank"><span class="ico">🎒</span><strong>MP छात्रवृत्ति पोर्टल</strong><small>छात्रवृत्ति आवेदन एवं स्थिति</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile green" href="https://cmhelpline.mp.gov.in/" target="_blank"><span class="ico">☎️</span><strong>CM हेल्पलाइन 181</strong><small>शिकायत एवं शिकायत की स्थिति</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile blue" href="https://mpedistrict.gov.in/" target="_blank"><span class="ico">📄</span><strong>MP ई-डिस्ट्रिक्ट</strong><small>लोक सेवा एवं प्रमाण-पत्र सेवाएँ</small><em>पोर्टल खोलें ↗</em></a>
+<a class="tile orange" href="https://mp.gov.in/" target="_blank"><span class="ico">🏢</span><strong>मध्य प्रदेश शासन</strong><small>राज्य सरकार का मुख्य पोर्टल</small><em>आधिकारिक वेबसाइट ↗</em></a>
+</div>
+<h2 class="section-title" id="central">🇮🇳 केंद्र सरकार की महत्वपूर्ण सेवाएँ</h2><div class="grid">
+<a class="tile orange" href="https://uidai.gov.in/" target="_blank"><span class="ico">🆔</span><strong>आधार — UIDAI</strong><small>आधार की आधिकारिक सेवाएँ</small><em>UIDAI ↗</em></a>
+<a class="tile green" href="https://www.incometax.gov.in/" target="_blank"><span class="ico">💳</span><strong>आयकर विभाग</strong><small>PAN, ITR और टैक्स सेवाएँ</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile blue" href="https://voters.eci.gov.in/" target="_blank"><span class="ico">🗳️</span><strong>वोटर सेवा पोर्टल</strong><small>मतदाता पंजीकरण एवं सुधार</small><em>ECI पोर्टल ↗</em></a>
+<a class="tile purple" href="https://www.passportindia.gov.in/" target="_blank"><span class="ico">🛂</span><strong>पासपोर्ट सेवा</strong><small>पासपोर्ट आवेदन एवं स्थिति</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile red" href="https://www.digilocker.gov.in/" target="_blank"><span class="ico">📁</span><strong>DigiLocker</strong><small>डिजिटल दस्तावेज़</small><em>आधिकारिक पोर्टल ↗</em></a>
+<a class="tile green" href="https://www.india.gov.in/" target="_blank"><span class="ico">🇮🇳</span><strong>National Portal of India</strong><small>केंद्र सरकार की जानकारी और सेवाएँ</small><em>भारत सरकार ↗</em></a>
+</div>
+<h2 class="section-title" id="bhind">📍 भिंड–लहार जिला सेवाएँ</h2><div class="grid">
+<a class="tile orange" href="https://bhind.nic.in/" target="_blank"><span class="ico">📍</span><strong>भिंड जिला आधिकारिक वेबसाइट</strong><small>जिला सूचना, आदेश और सेवाएँ</small><em>जिला पोर्टल ↗</em></a>
+<a class="tile green" href="https://bhind.nic.in/en/notice/" target="_blank"><span class="ico">📢</span><strong>भिंड जिला नोटिस</strong><small>जिला स्तरीय सूचना एवं आदेश</small><em>नोटिस देखें ↗</em></a>
+<a class="tile blue" href="https://www.mponline.gov.in/portal/" target="_blank"><span class="ico">🏪</span><strong>लोक सेवा / MPOnline</strong><small>नागरिक आवेदन और सेवाएँ</small><em>पोर्टल खोलें ↗</em></a>
+</div>
+<h2 class="section-title" id="notice">🔔 महत्वपूर्ण अपडेट और नोटिफिकेशन</h2><div class="notice"><p><b>अपडेट देखने के लिए:</b> नीचे दिए गए विभागीय नोटिस पेज नियमित रूप से खुलेंगे। यह पेज अपने आप सरकारी साइटों से नई खबरें डाउनलोड नहीं करता; हर लिंक मूल विभाग की लाइव सूचना पर ले जाता है।</p><ul>
+<li><a href="https://esb.mp.gov.in/Hindi/h_home_n.html" target="_blank">MPESB — नवीन भर्ती, परीक्षा, एडमिट कार्ड और रिजल्ट</a></li>
+<li><a href="https://iforms.mponline.gov.in/" target="_blank">MPOnline — वर्तमान आवेदन एवं भर्ती सूचनाएँ</a></li>
+<li><a href="https://employmentnews.gov.in/NewEmp/Home.aspx" target="_blank">Employment News — केंद्र/राज्य सरकारी नौकरी</a></li>
+<li><a href="https://bhind.nic.in/en/notice/" target="_blank">भिंड जिला — नवीन आदेश एवं नोटिस</a></li>
+<li><a href="https://pmayg.dord.gov.in/" target="_blank">PMAY-G — ग्रामीण आवास योजना</a></li>
+</ul><small id="updated"></small></div>
+</main>
+<footer><p><b>☀ SURYA MP SARKARI KAAM</b></p><p>यह एक स्वतंत्र सूचना-सहायता वेबसाइट है, सरकारी वेबसाइट नहीं।</p><p>सभी आवेदन और भुगतान केवल संबंधित आधिकारिक सरकारी पोर्टल पर करें। किसी एजेंट को OTP/पासवर्ड न दें।</p><p>© 2026 SURYA MP SARKARI KAAM</p></footer>
+<script>
+const fmt=new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});
+const df=new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const mf=new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',month:'long',year:'numeric'});
+function tick(){const d=new Date();document.getElementById('time').textContent=fmt.format(d);document.getElementById('daydate').textContent=df.format(d);document.getElementById('month').textContent=mf.format(d)}
+tick();setInterval(tick,1000);
+document.getElementById('updated').textContent='इस पेज का लिंक-संग्रह अपडेट: 30 नवम्बर 2026 • समय: '+fmt.format(new Date())+' (IST)';
+</script></body></html>
