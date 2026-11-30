@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://suryaonlineservices.github.io/Surya-Mp-Sarkari-Kaam/sitemap.xml
