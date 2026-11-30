@@ -4,492 +4,332 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#102b53">
+<meta name="theme-color" content="#102d59">
 <title>SURYA MP SARKARI KAAM | सरकारी सेवा पोर्टल</title>
-<meta name="description" content="मध्य प्रदेश एवं केंद्र सरकार की योजनाएं, सरकारी नौकरी, भर्ती, रिजल्ट, एडमिट कार्ड और ऑनलाइन सेवाएं।">
+<meta name="description" content="मध्य प्रदेश एवं भारत सरकार की सरकारी सेवाएं, योजनाएं, भर्ती, एडमिट कार्ड, रिजल्ट और ऑनलाइन सेवाएं एक ही जगह।">
 
 <style>
+:root{
+ --navy:#102d59;--blue:#1769aa;--saffron:#ff8c19;
+ --green:#13834b;--red:#d62828;--purple:#7137a8;
+ --gold:#ffca28;--white:#fff;--ink:#172b4d;
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
 body{
- margin:0;
- font-family:Arial,"Noto Sans Devanagari",sans-serif;
- background:#f3f6fa;
- color:#202b3c;
+ margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;
+ background:#f1f5fb;color:var(--ink)
 }
-
-/* COMPACT NATIONAL HEADER */
-.top-header{
- background:linear-gradient(110deg,#102b53,#174c78,#102b53);
- color:white;
- padding:9px 8px;
- border-bottom:4px solid #ff9933;
+a{text-decoration:none}
+.topline{
+ height:7px;background:linear-gradient(90deg,#ff9933 0 33.33%,#fff 33.33% 66.66%,#138808 66.66%)
 }
-.header-layout{
- max-width:1100px;
- margin:auto;
- display:grid;
- grid-template-columns:75px minmax(0,1fr) 55px 90px;
- align-items:center;
- gap:10px;
+header{
+ position:relative;min-height:230px;overflow:hidden;
+ background:#102d59;color:white;text-align:center;
+ display:flex;align-items:center;justify-content:center;
+ padding:22px 12px;
 }
-.gandhi-photo{
- width:75px;
- height:92px;
- object-fit:cover;
- object-position:center;
- border:2px solid #ffcf79;
- border-radius:8px;
- background:white;
+.header-photo{
+ position:absolute;inset:0;width:100%;height:100%;
+ object-fit:cover;object-position:center 48%;
 }
-.header-center{
- text-align:center;
- min-width:0;
+.header-shade{
+ position:absolute;inset:0;
+ background:linear-gradient(90deg,rgba(5,20,48,.83),rgba(5,20,48,.38),rgba(5,20,48,.83))
 }
-.logo{
- font-size:clamp(15px,2.5vw,25px);
- font-weight:900;
- color:#fff;
- line-height:1.35;
+.header-content{position:relative;z-index:2;width:100%}
+.header-content h1{
+ margin:0;font-size:clamp(22px,4vw,36px);
+ font-weight:900;text-shadow:2px 3px 5px #000;
+ color:#fff
 }
-.subtitle{
- font-size:12px;
- font-weight:bold;
- color:#ffe0ad;
- margin-top:3px;
+.header-content .tricolor{
+ margin:9px auto;width:min(340px,85%);height:6px;border-radius:8px;
+ background:linear-gradient(90deg,#ff9933 0 33%,white 33% 66%,#138808 66%)
 }
-.header-line{
- font-size:10px;
- color:#e5efff;
- margin-top:4px;
+.header-content p{margin:7px 0;font-size:14px;font-weight:bold;text-shadow:1px 2px 4px #000}
+.header-content .tag{color:#ffe08a;font-weight:bold}
+.header-meta{
+ display:flex;justify-content:center;align-items:center;gap:14px;
+ flex-wrap:wrap;margin-top:12px;font-size:12px;font-weight:bold
 }
-
-/* REAL INDIAN FLAG */
-.flag-wrap{
- width:94px;
- max-width:100%;
- margin:6px auto 3px;
- perspective:300px;
+.live-pill{
+ background:#e60023;color:#fff;padding:6px 12px;border-radius:30px;
+ animation:pulse 1.3s infinite
 }
-.india-flag{
- width:100%;
- height:32px;
- display:block;
- border:1px solid #ffffff80;
- border-radius:2px;
- overflow:hidden;
- transform-origin:left center;
- animation:flagWave 2.5s ease-in-out infinite;
- box-shadow:0 2px 7px #0005;
-}
-@keyframes flagWave{
- 0%,100%{transform:rotateY(-7deg) skewY(0deg)}
- 50%{transform:rotateY(10deg) skewY(1deg)}
-}
-.chakra-spin{
- transform-origin:50px 16px;
- animation:chakraRotate 8s linear infinite;
-}
-@keyframes chakraRotate{
- to{transform:rotate(360deg)}
-}
-.fort-photo{
- width:100%;
- max-width:310px;
- height:70px;
- display:block;
- object-fit:cover;
- object-position:center 48%;
- margin:4px auto 0;
- border:2px solid #e9bd75;
- border-radius:6px;
- background:#d9dce1;
-}
-.fort-caption{
- font-size:10px;
- color:#ffe0ad;
- margin-top:3px;
-}
-.emblem-photo{
- width:48px;
- height:65px;
- object-fit:contain;
- background:#fff;
- padding:3px;
- border-radius:5px;
- display:block;
- margin:auto;
-}
-.clock-panel{
- text-align:center;
- border-left:1px solid #ffffff55;
- padding-left:7px;
- min-width:0;
-}
-.clock-live{
- color:#ff6565;
- font-size:10px;
- font-weight:900;
- letter-spacing:1px;
-}
-.live-dot{
- display:inline-block;
- width:6px;
- height:6px;
- border-radius:50%;
- background:#ff2929;
- margin-right:3px;
- animation:blink 1s infinite;
-}
-@keyframes blink{50%{opacity:.25}}
-.clock-time{
- font-size:17px;
- font-weight:900;
- color:#fff;
- margin:5px 0 3px;
- font-variant-numeric:tabular-nums;
-}
-.clock-day,.clock-date{
- font-size:10px;
- color:#ffe0ad;
- line-height:1.6;
-}
-
-/* NAVIGATION */
+@keyframes pulse{50%{opacity:.55}}
+.clock{background:#081a35cc;padding:6px 10px;border-radius:20px}
 nav{
- background:#102b53;
- padding:10px;
- display:flex;
- gap:8px;
- justify-content:center;
- flex-wrap:wrap;
- position:sticky;
- top:0;
- z-index:5;
+ position:sticky;top:0;z-index:20;background:#102d59;
+ display:flex;align-items:center;justify-content:center;flex-wrap:wrap;
+ box-shadow:0 3px 9px #0002
 }
-nav a{
- color:white;
- text-decoration:none;
- font-size:13px;
- font-weight:bold;
- padding:8px 11px;
- border-radius:6px;
- background:#244d7e;
+nav a{color:#fff;padding:13px 15px;font-size:13px;font-weight:bold}
+nav a:hover{background:#ff8c19;color:#111}
+.container{width:min(1180px,95%);margin:18px auto}
+.notice-strip{
+ background:linear-gradient(90deg,#fff4dc,#fff);
+ border-left:5px solid var(--saffron);padding:12px 14px;
+ border-radius:9px;margin-bottom:18px;font-size:13px
 }
-nav a:hover{background:#e17b1b}
-
-/* MAIN CONTENT */
-.container{
- max-width:1100px;
- margin:auto;
- padding:15px;
+.section-title{
+ font-size:21px;margin:22px 0 13px;color:#123765;
+ border-left:5px solid #ff8c19;padding-left:10px
 }
-.heading{
- text-align:center;
- color:#153c73;
- font-size:21px;
- margin:24px 0 14px;
- font-weight:900;
+.searchbar{display:flex;gap:8px;margin:12px 0 18px}
+.searchbar input{
+ flex:1;min-width:0;padding:13px;border:1px solid #cbd5e1;
+ border-radius:9px;font-size:15px
+}
+.searchbar button{
+ border:0;background:#123765;color:white;border-radius:9px;
+ padding:0 18px;font-weight:bold
 }
 .grid{
- display:grid;
- grid-template-columns:repeat(2,minmax(0,1fr));
- gap:12px;
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));
+ gap:12px
 }
-.card{
- background:white;
- border-radius:12px;
- padding:15px 10px;
- text-align:center;
- box-shadow:0 2px 9px #00000012;
- border-top:4px solid #ff9933;
+.service{
+ display:block;padding:16px 12px;border-radius:13px;color:white;
+ min-height:105px;box-shadow:0 3px 9px #00000016;
+ transition:.2s;border:1px solid #ffffff55
 }
-.card a{
- text-decoration:none;
- color:#183b68;
- font-weight:bold;
- display:block;
- font-size:14px;
+.service:hover{transform:translateY(-3px);box-shadow:0 7px 15px #0002}
+.service .ico{font-size:27px;display:block;margin-bottom:7px}
+.service b{font-size:14px;display:block}
+.service small{display:block;margin-top:5px;font-size:11px;opacity:.93}
+.c1{background:linear-gradient(135deg,#087bba,#174a91)}
+.c2{background:linear-gradient(135deg,#16864c,#075b38)}
+.c3{background:linear-gradient(135deg,#f39a19,#c95b0b)}
+.c4{background:linear-gradient(135deg,#803fc0,#4a2380)}
+.c5{background:linear-gradient(135deg,#d63a46,#98202d)}
+.c6{background:linear-gradient(135deg,#008b91,#075e6d)}
+.c7{background:linear-gradient(135deg,#344c9a,#172b63)}
+.c8{background:linear-gradient(135deg,#ad6a0b,#74400b)}
+.pan-feature{
+ background:linear-gradient(110deg,#fff1cf,#ffe1a1);
+ border:2px solid #f2a900;border-radius:14px;padding:15px;margin-bottom:18px
 }
-.symbol{
- font-size:27px;
- display:block;
- margin-bottom:8px;
+.pan-feature h3{margin:0 0 10px;color:#754000}
+.pan-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.pan-links a{
+ display:block;padding:13px;border-radius:10px;color:#fff;font-weight:bold;
+ text-align:center;background:linear-gradient(135deg,#df7b00,#a94c00)
 }
-.live-section{
- background:white;
- border-radius:12px;
- margin:12px 0;
- padding:14px;
- box-shadow:0 2px 8px #00000012;
- border-left:5px solid #138808;
+.pan-links a:nth-child(2){background:linear-gradient(135deg,#1769aa,#123765)}
+.live-head{
+ background:linear-gradient(100deg,#102d59,#1769aa);
+ color:white;padding:16px;border-radius:13px 13px 0 0;
+ display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap
 }
-.live-section h3{
- margin:0 0 12px;
- color:#153c73;
+.live-head h2{margin:0;font-size:20px}
+.live-head span{font-size:12px}
+.live-grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:13px;margin-top:14px
 }
-.live-notice{
- padding:10px 5px;
- border-bottom:1px solid #e5e9ef;
- line-height:1.6;
+.live-card{
+ background:white;border-radius:12px;overflow:hidden;
+ box-shadow:0 3px 12px #00000012;border:1px solid #e3eaf3;
+ min-height:190px
 }
-.live-notice a{
- color:#174d91;
- text-decoration:none;
- font-weight:bold;
+.live-card h3{
+ margin:0;padding:13px;color:#fff;font-size:15px;
+ display:flex;align-items:center;gap:8px
 }
-.live-notice a:hover{text-decoration:underline}
-.tag{
- display:inline-block;
- background:#d92323;
- color:white;
- padding:3px 8px;
- border-radius:5px;
- font-size:11px;
- margin-right:6px;
+.lh1{background:#d52d36}.lh2{background:#17834b}
+.lh3{background:#1769aa}.lh4{background:#7137a8}
+.lh5{background:#c8780b}
+.live-list{padding:12px;min-height:100px}
+.live-list ul{padding-left:18px;margin:0}
+.live-list li{font-size:13px;line-height:1.6;margin:5px 0}
+.live-list a{color:#174c88;font-weight:bold}
+.loading-text{font-size:13px;color:#667085}
+.updated{
+ background:#edf3fa;padding:10px 13px;font-size:12px;
+ border-radius:0 0 10px 10px;color:#43536b
 }
-footer{
- margin-top:30px;
- background:#102b53;
- color:white;
- text-align:center;
- padding:22px 12px;
- line-height:1.8;
+.footer{
+ background:#102d59;color:#fff;text-align:center;padding:24px 12px;
+ margin-top:30px;font-size:13px
 }
-.small{
- font-size:12px;
- color:#d8e3f3;
-}
-
-@media(min-width:650px){
- .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-}
-@media(max-width:420px){
- .top-header{padding:7px 5px}
- .header-layout{
-  grid-template-columns:53px minmax(0,1fr) 39px 68px;
-  gap:5px;
- }
- .gandhi-photo{
-  width:53px;
-  height:75px;
- }
- .emblem-photo{
-  width:36px;
-  height:53px;
- }
- .clock-panel{padding-left:4px}
- .clock-time{font-size:13px}
- .clock-day,.clock-date{font-size:9px}
- .clock-live{font-size:9px}
- .logo{font-size:14px}
- .subtitle{font-size:10px}
- .header-line{font-size:9px}
- .flag-wrap{width:75px}
- .india-flag{height:26px}
- .fort-photo{height:55px}
- .fort-caption{font-size:9px}
- nav{gap:6px;padding:8px 5px}
- nav a{font-size:11px;padding:7px 8px}
+.footer p{margin:7px}
+.disclaimer{font-size:11px;color:#dbe7f7;line-height:1.6;max-width:850px;margin:12px auto}
+@media(max-width:600px){
+ header{min-height:190px}
+ nav{justify-content:flex-start}
+ nav a{padding:11px 10px;font-size:12px}
+ .container{width:94%}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .service{min-height:100px;padding:13px 10px}
+ .live-grid{grid-template-columns:1fr}
+ .section-title{font-size:19px}
 }
 </style>
 </head>
 
 <body>
+<div class="topline"></div>
 
-<header class="top-header">
- <div class="header-layout">
-
-  <!-- GANDHI JI WITH CHARKHA -->
-  <img
-   class="gandhi-photo"
-   src="https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi_at_the_spinning_wheel.jpg"
-   alt="महात्मा गांधी चरखा चलाते हुए"
-   loading="eager"
-  >
-
-  <!-- CENTRAL TITLE, FLAG AND RED FORT -->
-  <div class="header-center">
-   <div class="logo">🇮🇳 SURYA MP SARKARI KAAM</div>
-   <div class="subtitle">मध्य प्रदेश एवं भारत सरकार का डिजिटल सेवा पोर्टल</div>
-   <div class="header-line">जनसेवा • रोजगार • सरकारी योजनाएं • ऑनलाइन सेवाएं</div>
-
-   <div class="flag-wrap">
-    <svg class="india-flag" viewBox="0 0 100 60"
-     xmlns="http://www.w3.org/2000/svg" aria-label="भारतीय तिरंगा">
-     <rect width="100" height="20" fill="#FF9933"/>
-     <rect y="20" width="100" height="20" fill="#FFFFFF"/>
-     <rect y="40" width="100" height="20" fill="#138808"/>
-     <g class="chakra-spin" fill="none" stroke="#000080" stroke-width="1.4">
-      <circle cx="50" cy="30" r="8.2"/>
-      <circle cx="50" cy="30" r="1.3" fill="#000080"/>
-      <path d="
-       M50 21.8V38.2 M41.8 30H58.2
-       M44.2 24.2L55.8 35.8
-       M55.8 24.2L44.2 35.8
-       M46.9 22.2L53.1 37.8
-       M53.1 22.2L46.9 37.8
-       M42.2 26.9L57.8 33.1
-       M42.2 33.1L57.8 26.9
-      "/>
-     </g>
-    </svg>
-   </div>
-
-   <img
-    class="fort-photo"
-    src="https://commons.wikimedia.org/wiki/Special:FilePath/Red_Fort%2C_Delhi_India.jpg"
-    alt="दिल्ली का ऐतिहासिक लाल किला"
-    loading="eager"
-   >
-   <div class="fort-caption">लाल किला • नई दिल्ली • भारत</div>
+<header>
+ <img class="header-photo"
+ src="https://upload.wikimedia.org/wikipedia/commons/1/12/Red_Fort_%2CDelhi_%2Cindia.jpg"
+ alt="दिल्ली का लाल किला"
+ onerror="this.style.display='none'">
+ <div class="header-shade"></div>
+ <div class="header-content">
+  <div class="tag">🇮🇳 भारत सरकार • मध्य प्रदेश सरकार 🇮🇳</div>
+  <div class="tricolor"></div>
+  <h1>🇮🇳 SURYA MP SARKARI KAAM 🇮🇳</h1>
+  <p>मध्य प्रदेश एवं भारत सरकार का डिजिटल सेवा पोर्टल</p>
+  <p class="tag">जनसेवा • रोजगार • सरकारी योजनाएं • ऑनलाइन सेवाएं</p>
+  <div class="header-meta">
+   <span class="live-pill">● LIVE UPDATE</span>
+   <span class="clock" id="digitalClock">समय लोड हो रहा है</span>
+   <span class="clock" id="digitalDate">तारीख लोड हो रही है</span>
   </div>
-
-  <!-- NATIONAL EMBLEM -->
-  <img
-   class="emblem-photo"
-   src="https://commons.wikimedia.org/wiki/Special:FilePath/Emblem_of_India.svg"
-   alt="भारत का राष्ट्रीय प्रतीक अशोक स्तंभ"
-   loading="eager"
-  >
-
-  <!-- SMALL LIVE CLOCK -->
-  <div class="clock-panel">
-   <div class="clock-live"><span class="live-dot"></span>LIVE</div>
-   <div class="clock-time" id="digitalTime">--:--:--</div>
-   <div class="clock-day" id="digitalDay">दिन</div>
-   <div class="clock-date" id="digitalDate">तारीख</div>
-  </div>
-
  </div>
 </header>
 
 <nav>
  <a href="#home">🏠 होम</a>
- <a href="#recruitment">💼 सरकारी भर्ती</a>
- <a href="#schemes">🏛️ योजनाएं</a>
  <a href="#services">🖥️ ऑनलाइन सेवाएं</a>
- <a href="#results">📢 रिजल्ट</a>
+ <a href="#mp">🏛️ MP पोर्टल</a>
+ <a href="#central">🇮🇳 केंद्र सरकार</a>
+ <a href="#live">🔴 LIVE नोटिफिकेशन</a>
 </nav>
 
 <main class="container" id="home">
+ <div class="notice-strip">
+  🇮🇳 <b>SURYA MP SARKARI KAAM</b> — सरकारी सेवाओं, भर्ती और योजनाओं की उपयोगी जानकारी एक ही जगह।
+  सभी लिंक संबंधित सरकारी वेबसाइटों पर खुलेंगे।
+ </div>
 
-<h2 class="heading">🌟 महत्वपूर्ण सरकारी सेवाएं</h2>
+ <div class="searchbar">
+  <input id="serviceSearch" type="search" placeholder="सेवा खोजें जैसे PAN, समग्र, खसरा, छात्रवृत्ति...">
+  <button onclick="searchServices()">खोजें</button>
+ </div>
 
-<div class="grid" id="services">
- <div class="card"><span class="symbol">🪪</span><a href="https://uidai.gov.in/" target="_blank">आधार कार्ड सेवा</a></div>
- <div class="card"><span class="symbol">💳</span><a href="https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html" target="_blank">पैन कार्ड आवेदन</a></div>
- <div class="card"><span class="symbol">🗳️</span><a href="https://voters.eci.gov.in/" target="_blank">वोटर कार्ड</a></div>
- <div class="card"><span class="symbol">👨‍👩‍👧</span><a href="https://samagra.gov.in/" target="_blank">समग्र ID</a></div>
- <div class="card"><span class="symbol">🏥</span><a href="https://beneficiary.nha.gov.in/" target="_blank">आयुष्मान कार्ड</a></div>
- <div class="card"><span class="symbol">🌾</span><a href="https://mpbhulekh.gov.in/" target="_blank">खसरा-खतौनी</a></div>
- <div class="card"><span class="symbol">🏢</span><a href="https://mpedistrict.gov.in/" target="_blank">MP लोकसेवा</a></div>
- <div class="card"><span class="symbol">💼</span><a href="https://nrega.nic.in/" target="_blank">मनरेगा जॉब कार्ड</a></div>
- <div class="card"><span class="symbol">🏦</span><a href="https://pmkisan.gov.in/" target="_blank">PM किसान योजना</a></div>
- <div class="card"><span class="symbol">📚</span><a href="https://scholarshipportal.mp.nic.in/" target="_blank">MP छात्रवृत्ति</a></div>
- <div class="card"><span class="symbol">📋</span><a href="https://nfsa.gov.in/" target="_blank">राशन कार्ड सेवाएं</a></div>
- <div class="card"><span class="symbol">🚘</span><a href="https://parivahan.gov.in/" target="_blank">ड्राइविंग लाइसेंस</a></div>
-</div>
+ <section id="services">
+  <h2 class="section-title">🌟 जरूरी ऑनलाइन सेवाएं</h2>
 
-<h2 class="heading">🏛️ केंद्र सरकार की महत्वपूर्ण वेबसाइट</h2>
-<div class="grid">
- <div class="card"><span class="symbol">🇮🇳</span><a href="https://www.india.gov.in/" target="_blank">National Portal</a></div>
- <div class="card"><span class="symbol">📢</span><a href="https://pib.gov.in/" target="_blank">PIB सरकारी समाचार</a></div>
- <div class="card"><span class="symbol">🎓</span><a href="https://www.ncs.gov.in/" target="_blank">National Career Service</a></div>
- <div class="card"><span class="symbol">🏠</span><a href="https://pmaymis.gov.in/" target="_blank">PM आवास योजना</a></div>
- <div class="card"><span class="symbol">💰</span><a href="https://www.myscheme.gov.in/" target="_blank">My Scheme Portal</a></div>
- <div class="card"><span class="symbol">📖</span><a href="https://www.digilocker.gov.in/" target="_blank">DigiLocker</a></div>
- <div class="card"><span class="symbol">🧑‍💻</span><a href="https://www.ugc.gov.in/" target="_blank">UGC</a></div>
- <div class="card"><span class="symbol">🏛️</span><a href="https://upsc.gov.in/" target="_blank">UPSC</a></div>
-</div>
+  <div class="pan-feature">
+   <h3>🪪 PAN CARD और INSTANT PAN सेवाएं</h3>
+   <div class="pan-links">
+    <a href="https://eportal.incometax.gov.in/iec/foservices/#/pre-login/instant-e-pan" target="_blank" rel="noopener">⚡ Instant e-PAN आवेदन / स्टेटस</a>
+    <a href="https://tinpan.proteantech.in/" target="_blank" rel="noopener">🪪 PAN कार्ड आवेदन / सुधार</a>
+   </div>
+   <p style="font-size:12px;margin-bottom:0">Instant e-PAN पात्र आवेदकों के लिए निःशुल्क है। आधार और उससे लिंक मोबाइल जरूरी है।</p>
+  </div>
 
-<h2 class="heading">🏵️ मध्य प्रदेश सरकारी सेवाएं</h2>
-<div class="grid">
- <div class="card"><span class="symbol">🏛️</span><a href="https://mp.gov.in/" target="_blank">MP Government</a></div>
- <div class="card"><span class="symbol">👨‍💼</span><a href="https://esb.mp.gov.in/" target="_blank">MP कर्मचारी चयन मंडल</a></div>
- <div class="card"><span class="symbol">📋</span><a href="https://mponline.gov.in/" target="_blank">MP Online</a></div>
- <div class="card"><span class="symbol">📜</span><a href="https://mpbhulekh.gov.in/" target="_blank">भू-अभिलेख</a></div>
- <div class="card"><span class="symbol">🏥</span><a href="https://ayushmanbharat.mp.gov.in/" target="_blank">MP स्वास्थ्य सेवाएं</a></div>
- <div class="card"><span class="symbol">👨‍🎓</span><a href="https://hed.mponline.gov.in/" target="_blank">उच्च शिक्षा</a></div>
- <div class="card"><span class="symbol">🚜</span><a href="https://farmer.mpdage.org/" target="_blank">किसान सेवाएं</a></div>
- <div class="card"><span class="symbol">📑</span><a href="https://mpedistrict.gov.in/" target="_blank">ई-डिस्ट्रिक्ट</a></div>
-</div>
+  <div class="grid" id="serviceGrid">
+   <a class="service c1" href="https://samagra.gov.in/" target="_blank" rel="noopener" data-search="samagra समग्र id परिवार सदस्य"><span class="ico">🆔</span><b>समग्र ID पोर्टल</b><small>परिवार / सदस्य ID</small></a>
+   <a class="service c2" href="https://webgis2.mpbhulekh.gov.in/" target="_blank" rel="noopener" data-search="mp bhulekh khasra khatauni भूलेख खसरा खतौनी"><span class="ico">📜</span><b>MP भूलेख WebGIS 2.0</b><small>खसरा • खतौनी • B-1</small></a>
+   <a class="service c3" href="https://scholarshipportal.mp.nic.in/Index.aspx" target="_blank" rel="noopener" data-search="mp scholarship छात्रवृत्ति"><span class="ico">🎓</span><b>MP छात्रवृत्ति</b><small>Scholarship Portal</small></a>
+   <a class="service c4" href="https://hescholarship.mp.gov.in/" target="_blank" rel="noopener" data-search="higher education scholarship उच्च शिक्षा छात्रवृत्ति"><span class="ico">📚</span><b>उच्च शिक्षा छात्रवृत्ति</b><small>Higher Education</small></a>
+   <a class="service c5" href="https://uidai.gov.in/" target="_blank" rel="noopener" data-search="aadhaar आधार"><span class="ico">🪪</span><b>आधार सेवा</b><small>UIDAI आधिकारिक पोर्टल</small></a>
+   <a class="service c6" href="https://voters.eci.gov.in/" target="_blank" rel="noopener" data-search="voter मतदाता वोटर कार्ड"><span class="ico">🗳️</span><b>वोटर कार्ड</b><small>चुनाव आयोग</small></a>
+   <a class="service c7" href="https://beneficiary.nha.gov.in/" target="_blank" rel="noopener" data-search="ayushman आयुष्मान कार्ड"><span class="ico">🏥</span><b>आयुष्मान कार्ड</b><small>Beneficiary Portal</small></a>
+   <a class="service c8" href="https://nrega.nic.in/" target="_blank" rel="noopener" data-search="job card मनरेगा जॉब कार्ड"><span class="ico">👷</span><b>मनरेगा / जॉब कार्ड</b><small>MGNREGA</small></a>
+   <a class="service c1" href="https://pmkisan.gov.in/" target="_blank" rel="noopener" data-search="pm kisan किसान सम्मान निधि"><span class="ico">🌾</span><b>PM किसान</b><small>किसान सम्मान निधि</small></a>
+   <a class="service c2" href="https://nfsa.gov.in/" target="_blank" rel="noopener" data-search="ration राशन कार्ड खाद्य सुरक्षा"><span class="ico">🍚</span><b>राशन / NFSA</b><small>राष्ट्रीय खाद्य सुरक्षा</small></a>
+   <a class="service c3" href="https://parivahan.gov.in/" target="_blank" rel="noopener" data-search="driving licence vehicle parivahan"><span class="ico">🚘</span><b>परिवहन सेवा</b><small>DL • RC • वाहन</small></a>
+   <a class="service c4" href="https://www.digilocker.gov.in/" target="_blank" rel="noopener" data-search="digilocker डिजिलॉकर दस्तावेज"><span class="ico">📁</span><b>डिजिलॉकर</b><small>डिजिटल दस्तावेज</small></a>
+  </div>
+ </section>
 
-<h2 class="heading">🔴 LIVE सरकारी अपडेट</h2>
+ <section id="mp">
+  <h2 class="section-title">🏛️ मध्य प्रदेश सरकारी पोर्टल</h2>
+  <div class="grid">
+   <a class="service c1" href="https://mp.gov.in/" target="_blank" rel="noopener"><span class="ico">🏛️</span><b>MP Government</b><small>मध्य प्रदेश शासन</small></a>
+   <a class="service c2" href="https://esb.mp.gov.in/" target="_blank" rel="noopener"><span class="ico">📝</span><b>MP कर्मचारी चयन मंडल</b><small>भर्ती / परीक्षा</small></a>
+   <a class="service c3" href="https://www.mponline.gov.in/" target="_blank" rel="noopener"><span class="ico">💻</span><b>MPOnline</b><small>ऑनलाइन सेवाएं</small></a>
+   <a class="service c4" href="https://mpedistrict.gov.in/MPL/Home.aspx" target="_blank" rel="noopener"><span class="ico">📄</span><b>MP ई-डिस्ट्रिक्ट</b><small>प्रमाण पत्र / सेवाएं</small></a>
+   <a class="service c5" href="https://mpbhulekh.gov.in/" target="_blank" rel="noopener"><span class="ico">🗺️</span><b>MP भू-नक्शा</b><small>भू-अभिलेख पोर्टल</small></a>
+   <a class="service c6" href="https://www.mpinfo.org/" target="_blank" rel="noopener"><span class="ico">📢</span><b>MP जनसंपर्क</b><small>सरकारी समाचार</small></a>
+   <a class="service c7" href="https://educationportal.mp.gov.in/" target="_blank" rel="noopener"><span class="ico">🏫</span><b>शिक्षा पोर्टल</b><small>स्कूल शिक्षा</small></a>
+   <a class="service c8" href="https://cmhelpline.mp.gov.in/" target="_blank" rel="noopener"><span class="ico">☎️</span><b>CM हेल्पलाइन</b><small>181 शिकायत सेवा</small></a>
+  </div>
+ </section>
 
-<div class="live-section" id="recruitment">
- <h3>🔴 💼 सरकारी भर्ती नोटिफिकेशन</h3>
- <div id="recruitmentBox">अपडेट लोड हो रहे हैं...</div>
-</div>
+ <section id="central">
+  <h2 class="section-title">🇮🇳 केंद्र सरकार के पोर्टल</h2>
+  <div class="grid">
+   <a class="service c1" href="https://www.india.gov.in/" target="_blank" rel="noopener"><span class="ico">🇮🇳</span><b>National Portal of India</b><small>भारत सरकार</small></a>
+   <a class="service c2" href="https://www.myscheme.gov.in/" target="_blank" rel="noopener"><span class="ico">📋</span><b>MyScheme</b><small>सरकारी योजनाएं खोजें</small></a>
+   <a class="service c3" href="https://www.pmkvyofficial.org/" target="_blank" rel="noopener"><span class="ico">🧰</span><b>Skill Development</b><small>कौशल विकास</small></a>
+   <a class="service c4" href="https://www.ncs.gov.in/" target="_blank" rel="noopener"><span class="ico">💼</span><b>National Career Service</b><small>रोजगार पोर्टल</small></a>
+   <a class="service c5" href="https://upsc.gov.in/" target="_blank" rel="noopener"><span class="ico">🏅</span><b>UPSC</b><small>केंद्रीय भर्ती</small></a>
+   <a class="service c6" href="https://www.pib.gov.in/" target="_blank" rel="noopener"><span class="ico">📰</span><b>PIB News</b><small>सरकारी प्रेस सूचना</small></a>
+   <a class="service c7" href="https://pmay-urban.gov.in/" target="_blank" rel="noopener"><span class="ico">🏠</span><b>PM आवास योजना</b><small>Urban Housing</small></a>
+   <a class="service c8" href="https://www.ugc.gov.in/" target="_blank" rel="noopener"><span class="ico">🎓</span><b>UGC</b><small>विश्वविद्यालय अनुदान आयोग</small></a>
+  </div>
+ </section>
 
-<div class="live-section" id="schemes">
- <h3>🟢 🏛️ केंद्र सरकार की नई योजनाएं</h3>
- <div id="schemeBox">अपडेट लोड हो रहे हैं...</div>
-</div>
+ <section id="live">
+  <div class="live-head">
+   <h2>🔴 LIVE सरकारी नोटिफिकेशन</h2>
+   <span><span class="live-pill">● LIVE</span> अपडेट बॉक्स</span>
+  </div>
 
-<div class="live-section" id="admit">
- <h3>🟠 🎫 Admit Card / प्रवेश पत्र</h3>
- <div id="admitCardBox">अपडेट लोड हो रहे हैं...</div>
-</div>
-
-<div class="live-section" id="results">
- <h3>🔵 📊 सरकारी Result / Merit List</h3>
- <div id="resultBox">अपडेट लोड हो रहे हैं...</div>
-</div>
-
-<div class="live-section">
- <h3>🟣 📝 Answer Key / उत्तर कुंजी</h3>
- <div id="answerKeyBox">अपडेट लोड हो रहे हैं...</div>
-</div>
-
-<p id="lastUpdated" style="text-align:center;font-size:12px;color:#555">
- अपडेट समय प्राप्त किया जा रहा है...
-</p>
-
+  <div class="live-grid">
+   <div class="live-card">
+    <h3 class="lh1">📢 नई भर्ती नोटिफिकेशन</h3>
+    <div class="live-list" id="recruitmentBox"><p class="loading-text">भर्ती अपडेट लोड हो रहे हैं...</p></div>
+   </div>
+   <div class="live-card">
+    <h3 class="lh2">🏛️ सरकारी योजनाएं</h3>
+    <div class="live-list" id="schemeBox"><p class="loading-text">योजना अपडेट लोड हो रहे हैं...</p></div>
+   </div>
+   <div class="live-card">
+    <h3 class="lh3">🎫 एडमिट कार्ड</h3>
+    <div class="live-list" id="admitCardBox"><p class="loading-text">एडमिट कार्ड अपडेट लोड हो रहे हैं...</p></div>
+   </div>
+   <div class="live-card">
+    <h3 class="lh4">📊 रिजल्ट / परिणाम</h3>
+    <div class="live-list" id="resultBox"><p class="loading-text">रिजल्ट अपडेट लोड हो रहे हैं...</p></div>
+   </div>
+   <div class="live-card">
+    <h3 class="lh5">🗝️ आंसर की</h3>
+    <div class="live-list" id="answerKeyBox"><p class="loading-text">आंसर की अपडेट लोड हो रही हैं...</p></div>
+   </div>
+  </div>
+  <div class="updated">🕒 अंतिम अपडेट: <b id="lastUpdated">अपडेट की प्रतीक्षा...</b></div>
+ </section>
 </main>
 
-<footer>
- <div style="font-size:24px">🇮🇳 SURYA MP SARKARI KAAM</div>
- <div>डिजिटल भारत • डिजिटल मध्य प्रदेश</div>
- <p class="small">यह एक निजी सूचना एवं लिंक पोर्टल है। यह किसी सरकारी विभाग की आधिकारिक वेबसाइट नहीं है। सभी सेवाएं संबंधित सरकारी वेबसाइटों पर उपलब्ध हैं।</p>
- <p class="small">© 2026 SURYA MP SARKARI KAAM</p>
+<footer class="footer">
+ <h3>🇮🇳 SURYA MP SARKARI KAAM 🇮🇳</h3>
+ <p>मध्य प्रदेश एवं भारत सरकार की ऑनलाइन सेवाएं</p>
+ <p>जनसेवा • रोजगार • शिक्षा • सरकारी योजनाएं</p>
+ <div class="disclaimer">
+  यह एक सूचना एवं सुविधा पोर्टल है, सरकारी वेबसाइट नहीं। सभी सेवाएं संबंधित विभागों की आधिकारिक वेबसाइट पर उपलब्ध होती हैं। आवेदन करने से पहले संबंधित विभाग की जानकारी और नियम अवश्य जांचें।
+ </div>
+ <p>© 2026 SURYA MP SARKARI KAAM</p>
 </footer>
 
-<!-- DIGITAL CLOCK SCRIPT -->
 <script>
-function updateDigitalClock(){
- const now = new Date();
-
- const time = new Intl.DateTimeFormat('hi-IN',{
-  timeZone:'Asia/Kolkata',
-  hour:'2-digit',
-  minute:'2-digit',
-  second:'2-digit',
-  hour12:true
- }).format(now);
-
- const day = new Intl.DateTimeFormat('hi-IN',{
-  timeZone:'Asia/Kolkata',
-  weekday:'long'
- }).format(now);
-
- const date = new Intl.DateTimeFormat('hi-IN',{
-  timeZone:'Asia/Kolkata',
-  day:'2-digit',
-  month:'short',
-  year:'numeric'
- }).format(now);
-
- document.getElementById('digitalTime').textContent=time;
- document.getElementById('digitalDay').textContent=day;
- document.getElementById('digitalDate').textContent=date;
+function updateClock(){
+ const now=new Date();
+ const time=now.toLocaleTimeString('hi-IN',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+ const date=now.toLocaleDateString('hi-IN',{weekday:'long',day:'2-digit',month:'long',year:'numeric'});
+ document.getElementById('digitalClock').textContent='🕒 '+time;
+ document.getElementById('digitalDate').textContent='📅 '+date;
 }
-updateDigitalClock();
-setInterval(updateDigitalClock,1000);
+updateClock();
+setInterval(updateClock,1000);
+
+function searchServices(){
+ const q=document.getElementById('serviceSearch').value.trim().toLowerCase();
+ document.querySelectorAll('#serviceGrid .service').forEach(card=>{
+  const hay=(card.innerText+' '+(card.dataset.search||'')).toLowerCase();
+  card.style.display=(!q||hay.includes(q))?'block':'none';
+ });
+}
+document.getElementById('serviceSearch').addEventListener('input',searchServices);
 </script>
 
-<!-- EXISTING LIVE NOTIFICATION SYSTEM - UNCHANGED -->
+<!-- मौजूदा LIVE notification system को चालू रखने के लिए यह फाइल जरूरी है -->
 <script src="js/live-updates.js"></script>
-
 </body>
 </html>
