@@ -1,0 +1,47 @@
+
+name: SURYA Sarkari Notice Auto Update
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    # हर 3 घंटे में ऑटो अपडेट
+    - cron: "0 */3 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sarkari-notice-update
+  cancel-in-progress: true
+
+jobs:
+  update-notices:
+    name: Check Government Notifications
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Run Notice Update Script
+        run: python scripts/update_notices.py
+
+      - name: Save New Updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/notices.json
+
+          if git diff --cached --quiet; then
+            echo "No new updates found"
+          else
+            git commit -m "Auto update government notices"
+            git push
+          fi
