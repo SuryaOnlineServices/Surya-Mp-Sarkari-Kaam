@@ -1,3 +1,4 @@
+
 name: Build SK Sarkari Kaam Android APK
 
 on:
@@ -11,7 +12,7 @@ permissions:
 
 jobs:
   build:
-    name: Build Android APK
+    name: Build VIP Android APK
     runs-on: ubuntu-latest
 
     steps:
@@ -41,7 +42,7 @@ jobs:
           SDKMANAGER=$(find "$SDK/cmdline-tools" -type f -name sdkmanager | head -n 1)
 
           if [ -z "$SDKMANAGER" ]; then
-            echo "ERROR: sdkmanager not found"
+            echo "SDK Manager not found"
             exit 1
           fi
 
@@ -54,13 +55,13 @@ jobs:
 
       - name: Prepare SK App
         run: |
-          if [ ! -f index.html ]; then
-            echo "ERROR: Root index.html not found"
-            exit 1
-          fi
+          test -f index.html
+          test -f sk-logo.png
 
-          mkdir -p www
+          mkdir -p www assets
           cp index.html www/index.html
+          cp sk-logo.png assets/icon-only.png
+          cp sk-logo.png assets/splash.png
 
           cat > package.json <<'EOF'
           {
@@ -70,19 +71,33 @@ jobs:
           }
           EOF
 
-          npm install @capacitor/core@7 @capacitor/android@7 @capacitor/cli@7
+          npm install @capacitor/core@7 @capacitor/android@7 @capacitor/cli@7 @capacitor/assets@3
 
           cat > capacitor.config.json <<'EOF'
           {
             "appId": "in.sksarkarikaam.app",
             "appName": "SK SABHI SARKARI KAAM",
-            "webDir": "www"
+            "webDir": "www",
+            "plugins": {
+              "SplashScreen": {
+                "launchShowDuration": 2500,
+                "backgroundColor": "#241309",
+                "showSpinner": false
+              }
+            }
           }
           EOF
 
       - name: Create Android Project
         run: |
           npx cap add android
+
+      - name: Generate VIP App Icon and Splash
+        run: |
+          npx capacitor-assets generate --android
+
+      - name: Sync Android Project
+        run: |
           npx cap sync android
 
       - name: Build APK
@@ -94,7 +109,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: SK-SABHI-SARKARI-KAAM-APK
+          name: SK-SABHI-SARKARI-KAAM-VIP-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 14
