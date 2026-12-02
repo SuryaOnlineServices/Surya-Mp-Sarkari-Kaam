@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   build:
-    name: Build VIP Android APK
+    name: Build SK VIP Android APK
     runs-on: ubuntu-latest
 
     steps:
@@ -55,23 +55,21 @@ jobs:
 
       - name: Prepare Website and Logo
         run: |
-          test -f index.html || {
-            echo "Root index.html missing"
+          set -e
+
+          test -s index.html || {
+            echo "ERROR: index.html missing"
             exit 1
           }
 
           test -s sk-logo.png || {
-            echo "sk-logo.png missing or empty"
+            echo "ERROR: sk-logo.png missing or empty"
             exit 1
           }
 
           mkdir -p www assets
 
           cp index.html www/index.html
-          cp sk-logo.png assets/icon-only.png
-          cp sk-logo.png assets/splash.png
-
-          file sk-logo.png
 
           cat > package.json <<'EOF'
           {
@@ -81,7 +79,83 @@ jobs:
           }
           EOF
 
-          npm install @capacitor/core@7 @capacitor/android@7 @capacitor/cli@7 @capacitor/assets@3
+          npm install @capacitor/core@7 @capacitor/android@7 @capacitor/cli@7 @capacitor/assets@3 @capacitor/splash-screen@7 sharp
+
+          node <<'NODE'
+          const sharp = require('sharp');
+
+          async function makeAssets() {
+            const source = 'sk-logo.png';
+
+            const logo = await sharp(source)
+              .resize(820, 820, {
+                fit: 'contain',
+                background: { r: 0, g: 0, b: 0, alpha: 0 }
+              })
+              .png()
+              .toBuffer();
+
+            const foreground = await sharp({
+              create: {
+                width: 1024,
+                height: 1024,
+                channels: 4,
+                background: { r: 0, g: 0, b: 0, alpha: 0 }
+              }
+            })
+              .composite([{ input: logo, gravity: 'centre' }])
+              .png()
+              .toBuffer();
+
+            const background = {
+              create: {
+                width: 1024,
+                height: 1024,
+                channels: 4,
+                background: '#241309'
+              }
+            };
+
+            await sharp(background)
+              .composite([{ input: logo, gravity: 'centre' }])
+              .png()
+              .toFile('assets/icon.png');
+
+            await sharp(foreground)
+              .toFile('assets/icon-foreground.png');
+
+            await sharp(background)
+              .png()
+              .toFile('assets/icon-background.png');
+
+            const splashLogo = await sharp(source)
+              .resize(1800, 1800, {
+                fit: 'contain',
+                background: { r: 0, g: 0, b: 0, alpha: 0 }
+              })
+              .png()
+              .toBuffer();
+
+            await sharp({
+              create: {
+                width: 2732,
+                height: 2732,
+                channels: 4,
+                background: '#241309'
+              }
+            })
+              .composite([{ input: splashLogo, gravity: 'centre' }])
+              .png()
+              .toFile('assets/splash.png');
+
+            console.log('All Android logo assets created successfully.');
+          }
+
+          makeAssets().catch(error => {
+            console.error(error);
+            process.exit(1);
+          });
+          NODE
 
           cat > capacitor.config.json <<'EOF'
           {
@@ -98,11 +172,20 @@ jobs:
           }
           EOF
 
+      - name: Verify Logo Assets
+        run: |
+          set -e
+          test -s assets/icon.png
+          test -s assets/icon-foreground.png
+          test -s assets/icon-background.png
+          test -s assets/splash.png
+          file assets/*.png
+
       - name: Create Android Project
         run: |
           npx cap add android
 
-      - name: Generate App Icon and Splash
+      - name: Generate Android Icons and Splash
         run: |
           npx capacitor-assets generate --android
 
@@ -110,16 +193,22 @@ jobs:
         run: |
           npx cap sync android
 
+      - name: Verify Android Icon Resources
+        run: |
+          set -e
+          find android/app/src/main/res -type f | sort
+          test -n "$(find android/app/src/main/res -type f \( -name 'ic_launcher.png' -o -name 'ic_launcher_foreground.png' -o -name 'ic_launcher.xml' \) | head -n 1)"
+
       - name: Build APK
         run: |
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew clean assembleDebug
 
-      - name: Upload VIP APK
+      - name: Upload New SK VIP APK
         uses: actions/upload-artifact@v4
         with:
-          name: SK-SABHI-SARKARI-KAAM-VIP-APK
+          name: SK-SABHI-SARKARI-KAAM-NEW-LOGO-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 14
