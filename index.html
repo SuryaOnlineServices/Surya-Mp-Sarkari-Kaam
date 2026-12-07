@@ -51,7 +51,10 @@ nav{
  display:flex;justify-content:center;flex-wrap:wrap;
  box-shadow:0 3px 10px #0003
 }
-nav a{color:white;padding:12px 11px;font-size:12px;font-weight:bold}
+nav a{
+ color:white;padding:12px 11px;font-size:12px;font-weight:bold;
+ transition:.2s
+}
 nav a:hover{background:var(--orange);color:#111}
 
 .container{width:min(1180px,95%);margin:18px auto}
@@ -165,6 +168,22 @@ button{
 .footer p{margin:7px}
 .disclaimer{max-width:850px;margin:13px auto;font-size:11px;line-height:1.7;color:#dbe7f7}
 
+/* MP PORTAL BUTTONS */
+.mp-3d-button{
+ border:2px solid #fff;
+ box-shadow:0 7px 0 #073c30,0 10px 18px #0005,inset 0 2px 5px #ffffff70;
+ transition:all .2s ease
+}
+.mp-3d-button:hover{
+ transform:translateY(-5px);
+ filter:brightness(1.15);
+ box-shadow:0 11px 0 #073c30,0 15px 22px #0005,inset 0 2px 5px #ffffff80
+}
+.mp-3d-button:active{
+ transform:translateY(5px);
+ box-shadow:0 2px 0 #073c30
+}
+
 @media(max-width:600px){
  header{min-height:190px}
  nav{justify-content:flex-start}
@@ -174,6 +193,234 @@ button{
  .service{min-height:100px;padding:12px 9px}
  .live-grid{grid-template-columns:1fr}
  .section-title{font-size:19px}
+}
+
+/* SK DOWNLOAD SECTION */
+.sk-download-section {
+  background:linear-gradient(145deg,#102d59,#071a38);
+  padding:30px 15px;
+  margin:25px auto;
+  border-radius:20px;
+  text-align:center;
+  color:white;
+  max-width:650px;
+  box-shadow:0 8px 25px #0004;
+}
+.sk-download-section h2 {
+  font-size:25px;
+  margin:0 0 10px;
+  font-weight:900;
+}
+.sk-download-section p {
+  font-size:14px;
+  margin:10px 0;
+}
+.sk-finger {
+  font-size:45px;
+  display:block;
+  animation:skPoint 1s infinite;
+}
+@keyframes skPoint {
+  0%,100% {transform:translateY(-5px)}
+  50% {transform:translateY(9px)}
+}
+.sk-apk-button {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  background:linear-gradient(180deg,#39ed8c,#08a94e);
+  color:#fff !important;
+  padding:19px 12px;
+  border:2px solid #a4ffc9;
+  border-radius:15px;
+  text-decoration:none !important;
+  font-size:clamp(16px,4vw,21px);
+  font-weight:900;
+  box-shadow:0 7px 0 #087a3b,0 12px 20px #0006;
+  transition:.15s;
+  animation:skGlow 2s infinite;
+}
+.sk-apk-button:active {
+  transform:translateY(6px);
+  box-shadow:0 1px 0 #087a3b;
+}
+@keyframes skGlow {
+  0%,100% {filter:brightness(1)}
+  50% {filter:brightness(1.15)}
+}
+.sk-android-icon {font-size:30px}
+.sk-download-note {
+  color:#d8e9ff;
+  font-size:12px !important;
+  margin-top:18px !important;
+}
+
+/* =====================================
+   ALL BUTTONS - 3D VIP COLORFUL DESIGN
+   ===================================== */
+
+/* सभी सरकारी सर्विस कार्ड */
+.service{
+ position:relative;
+ overflow:hidden;
+ border:2px solid #ffffffb8;
+ box-shadow:
+  0 7px 0 rgba(0,0,0,.25),
+  0 11px 18px rgba(0,0,0,.20),
+  inset 0 2px 5px rgba(255,255,255,.35);
+ transform:translateY(0);
+ transition:transform .2s ease,box-shadow .2s ease,filter .2s ease;
+}
+
+/* बटन पर हल्की चमक */
+.service::before,
+.gas-links a::before,
+.live-link::before,
+button::before,
+nav a::before{
+ content:"";
+ position:absolute;
+ top:0;
+ left:-120%;
+ width:65%;
+ height:100%;
+ background:linear-gradient(110deg,transparent,rgba(255,255,255,.28),transparent);
+ transform:skewX(-20deg);
+ transition:left .55s ease;
+ pointer-events:none;
+}
+.service:hover::before,
+.gas-links a:hover::before,
+.live-link:hover::before,
+button:hover::before,
+nav a:hover::before{
+ left:140%;
+}
+
+/* सर्विस कार्ड hover */
+.service:hover{
+ transform:translateY(-5px);
+ filter:brightness(1.12);
+ box-shadow:
+  0 11px 0 rgba(0,0,0,.27),
+  0 17px 23px rgba(0,0,0,.24),
+  inset 0 2px 6px rgba(255,255,255,.4);
+}
+.service:active{
+ transform:translateY(5px);
+ box-shadow:0 2px 0 rgba(0,0,0,.3);
+}
+
+/* खोजें और अन्य सामान्य बटन */
+button{
+ position:relative;
+ overflow:hidden;
+ border:2px solid #ffffffa8;
+ background:linear-gradient(180deg,#ffb347,#e65c00);
+ box-shadow:
+  0 6px 0 #9c3e00,
+  0 9px 15px #0004,
+  inset 0 2px 5px #ffffff80;
+ transition:all .18s ease;
+}
+button:hover{
+ transform:translateY(-3px);
+ filter:brightness(1.12);
+ box-shadow:0 9px 0 #9c3e00,0 13px 18px #0005,inset 0 2px 5px #ffffff90;
+}
+button:active{
+ transform:translateY(5px);
+ box-shadow:0 1px 0 #9c3e00;
+}
+
+/* गैस कंपनी के छोटे बटन */
+.gas-links a{
+ position:relative;
+ overflow:hidden;
+ border:1px solid #ffffffa8;
+ box-shadow:0 5px 0 #071a38,0 7px 12px #0003,inset 0 2px 4px #ffffff55;
+ transition:all .2s ease;
+}
+.gas-links a:hover{
+ transform:translateY(-3px);
+ filter:brightness(1.15);
+ box-shadow:0 8px 0 #071a38,0 11px 15px #0004;
+}
+.gas-links a:active{
+ transform:translateY(4px);
+ box-shadow:0 1px 0 #071a38;
+}
+
+/* लाइव अपडेट के वेबसाइट बटन */
+.live-link{
+ position:relative;
+ overflow:hidden;
+ border:1px solid #ffffffa8;
+ box-shadow:0 5px 0 #071a38,0 8px 13px #0003,inset 0 2px 4px #ffffff55;
+ transition:all .2s ease;
+}
+.live-link:hover{
+ transform:translateY(-3px);
+ filter:brightness(1.15);
+ box-shadow:0 8px 0 #071a38,0 12px 16px #0004;
+}
+.live-link:active{
+ transform:translateY(4px);
+ box-shadow:0 1px 0 #071a38;
+}
+
+/* ऊपर का नेविगेशन मेनू */
+nav a{
+ position:relative;
+ overflow:hidden;
+ border-bottom:3px solid transparent;
+ transition:all .2s ease;
+}
+nav a:hover{
+ border-bottom-color:#ffe08a;
+ transform:translateY(-2px);
+ box-shadow:0 4px 0 #a94d00;
+}
+
+/* APK डाउनलोड बटन - ग्रीन 3D */
+.sk-apk-button{
+ position:relative;
+ overflow:hidden;
+ border:2px solid #baffd5;
+ box-shadow:
+  0 8px 0 #087a3b,
+  0 13px 22px #0007,
+  inset 0 3px 7px #ffffffa0;
+ transition:all .2s ease;
+}
+.sk-apk-button:hover{
+ transform:translateY(-4px);
+ filter:brightness(1.12);
+ box-shadow:0 12px 0 #087a3b,0 17px 25px #0007,inset 0 3px 7px #ffffffa0;
+}
+.sk-apk-button:active{
+ transform:translateY(6px);
+ box-shadow:0 1px 0 #087a3b;
+}
+
+/* मोबाइल पर टैप करने पर अच्छा अनुभव */
+.service,
+.gas-links a,
+.live-link,
+button,
+.sk-apk-button{
+ -webkit-tap-highlight-color:transparent;
+ touch-action:manipulation;
+}
+
+/* छोटे मोबाइल में बटन फिट रहें */
+@media(max-width:600px){
+ .service{
+  box-shadow:0 5px 0 rgba(0,0,0,.25),0 8px 12px #0003,inset 0 2px 4px #ffffff55;
+ }
+ .sk-download-section{margin:22px 8px;padding:25px 12px}
+ .sk-apk-button{padding:17px 9px}
 }
 </style>
 </head>
@@ -306,6 +553,22 @@ button{
    <a class="service c6" href="https://mptenders.gov.in/nicgep/app" target="_blank" rel="noopener"><span class="ico">📑</span><b>MP ई-टेंडर</b><small>सरकारी निविदाएं</small></a>
    <a class="service c7" href="https://www.mppanchayatdarpan.gov.in/" target="_blank" rel="noopener"><span class="ico">🏘️</span><b>पंचायत दर्पण</b><small>पंचायत जानकारी</small></a>
    <a class="service c8" href="https://vivah.samagra.gov.in/" target="_blank" rel="noopener"><span class="ico">💍</span><b>समग्र विवाह पोर्टल</b><small>विवाह योजना सेवाएं</small></a>
+
+   <a class="service c3 mp-3d-button"
+      href="https://evikas.mpkrishi.mp.gov.in/OFRDHome/Home"
+      target="_blank" rel="noopener">
+    <span class="ico">🌾</span>
+    <b>MP ई-विकास प्रणाली</b>
+    <small>खाद वितरण • किसान ई-टोकन • कृषि सेवाएं</small>
+   </a>
+
+   <a class="service c2 mp-3d-button"
+      href="https://mpfr.agristack.gov.in/farmer-registry-mp/#/"
+      target="_blank" rel="noopener">
+    <span class="ico">🚜</span>
+    <b>MP AgriStack / Farmer Registry</b>
+    <small>किसान ID • Farmer Registry • पंजीकरण</small>
+   </a>
   </div>
  </section>
 
@@ -386,10 +649,6 @@ function searchServices(){
 }
 document.getElementById("serviceSearch").addEventListener("input",searchServices);
 
-/*
-  ये आधिकारिक सूचना स्रोतों के लिंक हैं।
-  वास्तविक पदों की तारीख तभी डालें जब विभागीय नोटिस से पुष्टि हो।
-*/
 const NOTIFICATIONS={
  recruitment:[
   {title:"MP कर्मचारी चयन मंडल — भर्ती और परीक्षा अपडेट",category:"आधिकारिक भर्ती स्रोत",url:"https://esb.mp.gov.in/"},
@@ -444,71 +703,6 @@ renderBox("answerKeyBox",NOTIFICATIONS.answerKeys);
 document.getElementById("lastUpdated").textContent=
  new Date().toLocaleString("hi-IN");
 </script>
-
-<!-- SK SARKARI KAAM VIP ANDROID DOWNLOAD -->
-<style>
-.sk-download-section {
-  background:linear-gradient(145deg,#102d59,#071a38);
-  padding:30px 15px;
-  margin:25px auto;
-  border-radius:20px;
-  text-align:center;
-  color:white;
-  max-width:650px;
-  box-shadow:0 8px 25px #0004;
-}
-.sk-download-section h2 {
-  font-size:25px;
-  margin:0 0 10px;
-  font-weight:900;
-}
-.sk-download-section p {
-  font-size:14px;
-  margin:10px 0;
-}
-.sk-finger {
-  font-size:45px;
-  display:block;
-  animation:skPoint 1s infinite;
-}
-@keyframes skPoint {
-  0%,100% {transform:translateY(-5px)}
-  50% {transform:translateY(9px)}
-}
-.sk-apk-button {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:12px;
-  background:linear-gradient(180deg,#39ed8c,#08a94e);
-  color:#fff !important;
-  padding:19px 12px;
-  border:2px solid #a4ffc9;
-  border-radius:15px;
-  text-decoration:none !important;
-  font-size:clamp(16px,4vw,21px);
-  font-weight:900;
-  box-shadow:0 7px 0 #087a3b,0 12px 20px #0006;
-  transition:.15s;
-  animation:skGlow 2s infinite;
-}
-.sk-apk-button:active {
-  transform:translateY(6px);
-  box-shadow:0 1px 0 #087a3b;
-}
-@keyframes skGlow {
-  0%,100% {filter:brightness(1)}
-  50% {filter:brightness(1.15)}
-}
-.sk-android-icon {
-  font-size:30px;
-}
-.sk-download-note {
-  color:#d8e9ff;
-  font-size:12px !important;
-  margin-top:18px !important;
-}
-</style>
 
 <section class="sk-download-section">
   <h2>SK SARKARI KAAM VIP APP</h2>
