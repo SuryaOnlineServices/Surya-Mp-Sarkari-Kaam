@@ -1,7 +1,807 @@
 {
-  "last_updated": "2026-12-31T01:30:31.216199+00:00",
+  "last_updated": "2026-12-31T09:58:18.555674+00:00",
   "total": 200,
   "notices": [
+    {
+      "id": "79f6c6715f3399f3",
+      "title": "RVSKVV Recruitment 2026 – Apply Online for 18 Assistant Professor, Scientists Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/rvskvv-recruitment-2026-assistant-professor-scientists-3095572",
+      "published": "2026-12-31T09:31:02+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "64a68838f95cf1d1",
+      "title": "AIIMS Bathinda Faculty Recruitment 2026 – Apply Online for 38 Professor, Associate & Assistant Professor Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/aiims-bathinda-recruitment-2026-additional-professor-3095570",
+      "published": "2026-12-31T09:30:55+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "dba02b018e02dbdc",
+      "title": "Zilla Parishad Latur Medical Officer Recruitment 2026 – Walkin",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/zilla-parishad-latur-medical-officer-recruitment-2026-3095568",
+      "published": "2026-12-31T09:30:42+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "a8806f5b775a0b68",
+      "title": "District Programme Officer, Ambedkar Nagar Anganwadi Worker Recruitment 2026 – Apply Online for 154 Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/district-programme-officer-ambedkar-nagar-anganwadi-recruitment-2026-3095566",
+      "published": "2026-12-31T09:30:30+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "5938a226823a2a0a",
+      "title": "ZP Latur Part Time Lady Attendant Recruitment 2026 – Apply Offline for 35 Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/zp-latur-part-time-lady-attendant-recruitment-2026-3095564",
+      "published": "2026-12-31T09:30:22+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "58d705d3098411cf",
+      "title": "H&UDD Chairperson Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/h-udd-chairperson-recruitment-2026-3095562",
+      "published": "2026-12-31T09:20:46+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "7e073980342ab6d9",
+      "title": "RVSKVV Recruitment 2026 – Apply Online for 13 Associate Professor, Professor and More Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/rvskvv-recruitment-2026-associate-professor-3095560",
+      "published": "2026-12-31T09:20:22+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "5bb5182fba30e4a6",
+      "title": "IIT Kharagpur Project Research Assistant (Computer Science and Engineering) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iit-kharagpur-project-research-assistant-recruitment-2026-3095558",
+      "published": "2026-12-31T09:10:51+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "aa1aad5c272790ad",
+      "title": "Deputy Commissioner Bilaspur Kanungo Recruitment 2026 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/deputy-commissioner-bilaspur-kanungo-recruitment-2026-3095556",
+      "published": "2026-12-31T09:10:44+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "4e278850c0be2856",
+      "title": "MGPGIDS Consultant cum Registrar Recruitment 2026 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/mgpgids-consultant-cum-registrar-recruitment-2026-3095554",
+      "published": "2026-12-31T09:10:30+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "a2623b3700057e91",
+      "title": "AIR Patna Recruitment 2026 – Apply Offline for 2 Casual News Reader and Translator Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/air-patna-recruitment-2026-casual-news-reader-and-translator-3095552",
+      "published": "2026-12-31T09:00:54+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "e1d392135e448f39",
+      "title": "MANUU Nurse Recruitment 2026 – Walkin",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/manuu-nurse-recruitment-2026-3095550",
+      "published": "2026-12-31T09:00:36+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "ceaa752b7f96e4fa",
+      "title": "MANUU Driver-cum-Multi Tasking Staff Recruitment 2026 – Walk-in for 2 Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/manuu-driver-cum-multi-tasking-staff-recruitment-2026-3095548",
+      "published": "2026-12-31T09:00:27+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "17f4f046c1c40fb7",
+      "title": "MPUAT Recruitment 2026 – Walkin for 6 Young Professional, Field Assistant and More Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/mpuat-recruitment-2026-young-professional-field-assistant-3095546",
+      "published": "2026-12-31T08:50:34+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "e2c64a32ed95d34e",
+      "title": "IIT Gandhinagar Junior Research Fellow (Chemistry) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iit-gandhinagar-junior-research-fellow-chemistry-recruitment-2026-3095544",
+      "published": "2026-12-31T08:30:27+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "76f0dfbc04434433",
+      "title": "IIT Gandhinagar Project Associate I (Computer Science and Engineering) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-i-pa-i-recruitment-2026-3095542",
+      "published": "2026-12-31T08:30:20+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "7bf4f589d4f4cd08",
+      "title": "IIT Roorkee Project Attendant (Civil Engineering) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iit-roorkee-project-attendant-admn-tech-recruitment-2026-3095540",
+      "published": "2026-12-31T08:21:01+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "e83059cccaab6cd9",
+      "title": "CSIR-CGCRI Junior Research Fellow Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/csir-cgcri-junior-research-fellow-jrf-recruitment-2026-3095538",
+      "published": "2026-12-31T08:20:48+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "7165c46bea687920",
+      "title": "VMMC Recruitment 2026 – Apply Online for 5 Project Technical Support, Project Nurse Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/vmmc-recruitment-2026-project-technical-support-iii-project-nurse-iii-3095536",
+      "published": "2026-12-31T08:20:39+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "4510455d75c47504",
+      "title": "ICAR-CICR Young Professional I Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/icar-cicr-recruitment-2026-young-professional-i-yp-i-3095534",
+      "published": "2026-12-31T08:20:26+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "fea8d8cbc984d265",
+      "title": "NIT Meghalaya Research Project Intern Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/nit-meghalaya-research-project-intern-recruitment-2026-3095532",
+      "published": "2026-12-31T08:10:35+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "c2afc80ad9843f8c",
+      "title": "IIT Roorkee Project Assistant (Hydro & Renewable Energy) Recruitment 2026 – Walkin",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iit-roorkee-project-assistant-admin-hydro-renewable-recruitment-2026-3095530",
+      "published": "2026-12-31T08:10:22+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "5b3906793e15e35b",
+      "title": "KPESRB Operator (Fitter) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/kpesrb-operator-fitter-recruitment-2026-3095528",
+      "published": "2026-12-31T08:01:09+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "30eed51762ff4f12",
+      "title": "KPESRB Operator (Industries and Commerce) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/kpesrb-operator-electrician-recruitment-2026-3095526",
+      "published": "2026-12-31T08:01:02+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "045e3714baf63d42",
+      "title": "KPESRB Operator Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/kpesrb-operator-electronic-mechanic-recruitment-2026-3095524",
+      "published": "2026-12-31T08:00:55+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "e64a06a9f674bc82",
+      "title": "KPESRB Operator Trainee Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/kpesrb-operator-trainee-fitter-recruitment-2026-3095522",
+      "published": "2026-12-31T08:00:38+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "992462233c64d71a",
+      "title": "CCI Temporary Multi-Tasking Staff Recruitment 2026 – Walk-in",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/cci-temporary-multi-tasking-staff-recruitment-2026-3095520",
+      "published": "2026-12-31T07:51:34+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "ad50bf7e6635040f",
+      "title": "Pandu College Assistant Professor Recruitment 2026 – Walkin",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/pandu-college-recruitment-2026-assistant-professor-3095518",
+      "published": "2026-12-31T07:51:20+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "0a0f6efee77ab60d",
+      "title": "AIIMS Research Associate – I Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/aiims-research-associate-i-recruitment-2026-3095516",
+      "published": "2026-12-31T07:41:31+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "cec965f69f5ac150",
+      "title": "CARI Kolkata Recruitment 2026 – Walkin for 2 Senior Research Fellow, Research Associate Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/cari-kolkata-recruitment-2026-srf-and-research-associate-3095514",
+      "published": "2026-12-31T07:41:19+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "cde62e4d91a8607a",
+      "title": "CoE-KISTI Project Associate Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/coe-kisti-project-associate-recruitment-2026-3095512",
+      "published": "2026-12-31T07:40:59+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "9896cc09179cba8b",
+      "title": "Ladakh Youth Services and Sports Technical Officials Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/ladakh-youth-services-and-sports-technical-officials-recruitment-2026-3095510",
+      "published": "2026-12-31T07:40:51+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "38ac195098313dd2",
+      "title": "Gurugram University Re-appear Result 2026 Out - Check Revised Practical Marks (Non-Samarth) Online @ gurugramuniversity.ac.in",
+      "category": "सरकारी परिणाम",
+      "url": "https://www.freejobalert.com/articles/gurugram-university-re-appear-result-2026-3095508",
+      "published": "2026-12-31T07:38:54+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "2147ce66862ca7eb",
+      "title": "TAFCOFED Recruitment 2026 – Apply Offline for 7 Accountant, Regional Project Lead and More Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/tafcofed-recruitment-2026-apply-offline-for-7-accountant-regional-project-lead-and-more-posts-3095507",
+      "published": "2026-12-31T07:37:30+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "a69810424b5d5fcf",
+      "title": "CR Rao AIMSCS Machine Learning Engineer Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/cr-rao-aimscs-machine-learning-engineer-llm-speech-recruitment-2026-3095505",
+      "published": "2026-12-31T07:36:56+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "75c5cb09c03afa70",
+      "title": "Lucknow University Research Assistant Recruitment 2026 – Walkin",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/lucknow-university-research-assistant-recruitment-2026-3095503",
+      "published": "2026-12-31T07:24:52+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "f48c3d0f911c5c15",
+      "title": "DFPD Assistant Professor Recruitment 2026 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/dfpd-assistant-professor-recruitment-2026-3095501",
+      "published": "2026-12-31T07:24:14+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "50326eaeb3accae5",
+      "title": "Mahatma Gandhi University I Semester CBCS Undergraduate Time Table 2026 Out - Check Exam Dates Online @ mgu.ac.in",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/mahatma-gandhi-university-i-semester-cbcs-undergraduate-time-table-2026-3095499",
+      "published": "2026-12-31T07:23:03+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "b8a2ac131783ecad",
+      "title": "Kashi Naresh University Director Recruitment 2026 – Walkin",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/kashi-naresh-university-director-recruitment-2026-walkin-3095497",
+      "published": "2026-12-31T07:14:33+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "fef76b44203a07c6",
+      "title": "ESIC Varanasi Faculty Recruitment 2026 – Walkin for 34 Professor, Associate & Assistant Professor Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/esic-varanasi-faculty-recruitment-2026-walkin-for-34-professor-associate-assistant-professor-posts-3095494",
+      "published": "2026-12-31T07:13:39+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "d6e9bbd3b8ed1a07",
+      "title": "NCRA Centre Director Recruitment 2026 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/ncra-centre-director-recruitment-2026-3095492",
+      "published": "2026-12-31T07:10:46+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "95b4201ff48b9218",
+      "title": "NITT Junior Research Fellow (JRF) / Project Associate-I Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/nitt-junior-research-fellow-jrf-project-associate-i-recruitment-2026-3095490",
+      "published": "2026-12-31T07:10:28+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "60ea8e71fcc4702f",
+      "title": "Mahatma Gandhi University I Semester CBCS B.A / B.Com Time Table 2026 Out - Check Exam Dates Online @ mgu.ac.in",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/mahatma-gandhi-university-i-semester-cbcs-b-a-b-com-time-table-2026-3095488",
+      "published": "2026-12-31T07:06:31+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "3ad87de246b5e46e",
+      "title": "TRAI Advisor Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/trai-advisor-f-ea-recruitment-2026-3085944",
+      "published": "2026-12-31T07:05:36+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "7b9a58aeffb8da9a",
+      "title": "Rajasthan University LL.B. 2nd Year (Academic) New Scheme Result 2026 Out - Check Online @ result.uniraj.ac.in",
+      "category": "सरकारी परिणाम",
+      "url": "https://www.freejobalert.com/articles/rajasthan-university-ll-b-2nd-year-academic-new-scheme-result-2026-3095487",
+      "published": "2026-12-31T07:05:12+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "71fa297b3482c47d",
+      "title": "KEA KREIS Teacher Result 2026 Out - Download KK Provisional Score List PDF",
+      "category": "सरकारी परिणाम",
+      "url": "https://www.freejobalert.com/articles/kea-kreis-teacher-result-2026-3095486",
+      "published": "2026-12-31T07:02:44+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "52bfe6fd80d459b7",
+      "title": "AIIMS Bhubaneswar Nursing Officer Document Verification 2026 Out - Download NORCET-11 DV Notice PDF",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/aiims-bhubaneswar-nursing-officer-document-verification-2026-3095485",
+      "published": "2026-12-31T07:01:01+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "175b07bdd1f4e21c",
+      "title": "AUDC Guest Faculty (Life Science & Bioinformatics) Recruitment 2026 – Walkin",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/audc-guest-faculty-recruitment-2026-3095484",
+      "published": "2026-12-31T06:50:27+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "b28b3389effdfd52",
+      "title": "OSSSC CRE Recruitment 2026-27 Notification Out – Apply Online for 1712 Junior Assistant Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/osssc-recruitment-2026-junior-assistant-3095372",
+      "published": "2026-12-31T06:47:24+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "df551c81263a1479",
+      "title": "APS Chandimandir Recruitment 2026 – Apply Offline for 22 PRT, TGT and More Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/aps-chandimandir-recruitment-2026-apply-offline-for-22-prt-tgt-and-more-posts-3095482",
+      "published": "2026-12-31T06:33:49+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "d87bdcc480071104",
+      "title": "SGPGIMS Project Research Scientist Recruitment 2026 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/sgpgims-recruitment-2026-project-research-scientist-3095480",
+      "published": "2026-12-31T06:30:36+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "01baf5fe87f4489a",
+      "title": "Zilla Parishad Amravati Legal Officer Recruitment 2026 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/zilla-parishad-amravati-legal-officer-contractual-recruitment-2026-3095478",
+      "published": "2026-12-31T06:30:28+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "8f9d7de4d8915cc8",
+      "title": "Allahabad High Court Private Secretary Stage-II Admit Card 2026 Out - Download Hall Ticket",
+      "category": "Admit Card",
+      "url": "https://www.freejobalert.com/articles/allahabad-high-court-private-secretary-stage-ii-admit-card-2026-3095476",
+      "published": "2026-12-31T06:25:12+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "8248f32200acc707",
+      "title": "BRO GREF Admit Card 2026 Out - Check Exam Date and Call Letter Download Details",
+      "category": "Admit Card",
+      "url": "https://www.freejobalert.com/articles/bro-gref-admit-card-2026-3095475",
+      "published": "2026-12-31T06:19:39+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "238235a6fdefa61c",
+      "title": "WBPRB Constable Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/wbprb-constable-recruitment-2026-3095396",
+      "published": "2026-12-31T06:19:18+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "503526b39f03b997",
+      "title": "WAPCOS Recruitment 2026 – Apply Online for 33 Civil Engineer, GIS Expert and More Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/wapcos-recruitment-2026-civil-engineer-gis-expert-3095386",
+      "published": "2026-12-31T06:13:31+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "36d196f1c59b55bc",
+      "title": "MPPSC Taxation Assistant Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/mppsc-taxation-assistant-recruitment-2026-3095474",
+      "published": "2026-12-31T06:08:43+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "0edb29a875778902",
+      "title": "JKSSB Recruitment 2026-27 – 132 Vacancies, Apply Online from 22 February",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-27-apply-online-for-132-driver-junior-assistant-and-more-posts-3095472",
+      "published": "2026-12-31T06:01:21+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "c1fc944d2919dc9f",
+      "title": "TISS Junior Research Fellow Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/tiss-junior-research-fellow-jrf-recruitment-2026-3095469",
+      "published": "2026-12-31T06:01:01+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "74f6d6238ed7ac06",
+      "title": "East Godavari District Court Head Clerk Recruitment 2026 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/east-godavari-district-court-head-clerk-recruitment-2026-3095467",
+      "published": "2026-12-31T06:00:51+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "66d130703c8acafe",
+      "title": "CSIR-IHBT Consultant Recruitment 2026 – Walkin",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/csir-ihbt-consultant-part-time-recruitment-2026-3095465",
+      "published": "2026-12-31T06:00:39+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "2579d2be75b7f356",
+      "title": "NABCONS Recruitment 2026 – Apply Online for 3 Finance & Accounts Expert, Senior Consultant and More Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/nabcons-recruitment-2026-finance-accounts-expert-3095463",
+      "published": "2026-12-31T06:00:24+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "154c55587c811cea",
+      "title": "IIT Ropar Junior Research Fellow (Computer Science and Engineering) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iit-ropar-junior-research-fellow-jrf-computer-science-recruitment-2026-3095461",
+      "published": "2026-12-31T05:50:48+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "9f23d7e89f7de374",
+      "title": "CBPBU Supplementary Ph.D. Course Work Admit Card 2026 Out - Check Subjects Bengali, History & Others Online",
+      "category": "Admit Card",
+      "url": "https://www.freejobalert.com/articles/cbpbu-supplementary-ph-d-course-work-admit-card-2026-3095459",
+      "published": "2026-12-31T05:44:21+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "b326cab97b385863",
+      "title": "CSIR-CFTRI Project Associate – II Recruitment 2026 (Cancelled) – Notification Withdrawn",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/csir-cftri-recruitment-2026-project-associate-ii-3078980",
+      "published": "2026-12-31T05:43:33+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "f4d1de81032a2d0c",
+      "title": "JNTUA Assistant Professor Hall Ticket 2026 Out - Download Written Exam Admit Card at jntua.ac.in",
+      "category": "Admit Card",
+      "url": "https://www.freejobalert.com/articles/jntua-assistant-professor-hall-ticket-2026-3095458",
+      "published": "2026-12-31T05:41:04+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "1b465f7e560eeee3",
+      "title": "CDPD Recruitment 2026 – Walkin for 7 Creche Worker, Creche Helper Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/cdpd-recruitment-2026-creche-helper-creche-worker-3095457",
+      "published": "2026-12-31T05:40:42+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "50337ce7fb976f26",
+      "title": "AYCL Commercial Consultant as Personal Assistant/Executive Assistant to CMD/Director Recruitment 2026 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/aycl-commercial-consultant-as-personal-assistant-pa-recruitment-2026-3095455",
+      "published": "2026-12-31T05:40:23+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "36850d44dfe015d9",
+      "title": "Lucknow University Odd Semester Result 2026-27 Out - Check Result Online @ lkouniv.ac.in",
+      "category": "सरकारी परिणाम",
+      "url": "https://www.freejobalert.com/articles/university-of-lucknow-odd-semester-result-2026-27-3095453",
+      "published": "2026-12-31T05:38:51+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "0e393f5a20253e37",
+      "title": "Visva Bharati Upper Division Clerk Result 2026 Out - Download Written Exam Qualified List PDF",
+      "category": "सरकारी परिणाम",
+      "url": "https://www.freejobalert.com/articles/visva-bharati-upper-division-clerk-result-2026-3095452",
+      "published": "2026-12-31T05:38:06+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "2ce9a0b94e7ddd28",
+      "title": "JMI Non Teaching Syllabus 2026 Out - Download Private Secretary, Stenographer & Other Posts PDF",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/jmi-non-teaching-private-secretary-personal-assistant-syllabus-exam-pattern-3095451",
+      "published": "2026-12-31T05:36:15+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "1c09a126800aa960",
+      "title": "GNDU Assistant Editor Syllabus 2026 Out - Download Theory and Practical Test Exam Pattern PDF",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/gndu-assistant-editor-syllabus-3095450",
+      "published": "2026-12-31T05:34:41+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "edc68c69cd0eca57",
+      "title": "Kerala PSC Assistant Manager (IT) Shortlist 2026 Out - Download Short List PDF (Cat. No. 614/2025)",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/kerala-psc-assistant-manager-it-shortlist-2026-3095449",
+      "published": "2026-12-31T05:30:59+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "15100ef47864c716",
+      "title": "IIT Guwahati Recruitment 2026 – Apply Online for 4 Lab Assistant, Lab Attendant and More Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iit-guwahati-recruitment-2026-lab-assistant-lab-attendant-3095448",
+      "published": "2026-12-31T05:30:21+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "89a3b13975ad6b66",
+      "title": "NTA JEE Main 2027 Session 1 Exam City Intimation Slip Out - Check City Allotted Online @ nta.ac.in",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/nta-jee-main-2027-session-1-exam-city-intimation-slip-3095446",
+      "published": "2026-12-31T05:26:05+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "bb3fc378f27f1179",
+      "title": "KVASU Computer Assistant Recruitment 2026 – Walkin",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/kvasu-computer-assistant-recruitment-2026-3095445",
+      "published": "2026-12-31T05:00:23+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "a89cbe3764ad84bb",
+      "title": "NaBFID Senior Analyst Recruitment 2026 – Apply Online for 19 Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/nabfid-senior-analyst-recruitment-2026-apply-online-for-19-posts-3095443",
+      "published": "2026-12-31T04:39:04+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "ac8d999433a36eca",
+      "title": "IUST Recruitment 2026 – Apply Online for Assistant Professor, Tutor and More Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iust-recruitment-2026-assistant-professor-tutor-3094302",
+      "published": "2026-12-31T04:23:41+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "8724810220747c8f",
+      "title": "APPSC DIET Lecturer Recruitment 2026 Notification Out – Apply Online for 160 Senior Lecturer and Lecturer Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/appsc-recruitment-2026-apply-online-for-160-senior-lecturer-and-lecturer-posts-3073321",
+      "published": "2026-12-31T04:23:10+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "86130721954dd80f",
+      "title": "RRC ER Scouts and Guides Quota Exam Date 2026 Out - Check Group C & Group D Exam Schedule PDF",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/rrc-er-scouts-and-guides-quota-group-c-group-d-exam-date-2026-3095441",
+      "published": "2026-12-31T04:10:14+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "9723b259655583cf",
+      "title": "CSIR-CMERI Security Assistant Recruitment 2027 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/csir-cmeri-security-assistant-recruitment-2027-3085529",
+      "published": "2026-12-31T04:10:05+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "674e4441100f94ef",
+      "title": "IIMA Research Associate (Cyril Shroff-IIMA GC Leadership Academy) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iima-research-associate-cyril-shroff-iima-gc-recruitment-2026-3091253",
+      "published": "2026-12-31T04:08:01+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "e0dabcbe234ac84e",
+      "title": "HSSC PMT Date 2026 Out - Check Male Constable (GD) & Male Constable Schedule PDF",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/hssc-pmt-date-male-constable-2026-3095440",
+      "published": "2026-12-31T04:07:23+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "94bb23196c6e7d1e",
+      "title": "IICA Consultant Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iica-consultant-recruitment-2026-3091465",
+      "published": "2026-12-31T04:06:23+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "20a6ddc5d7a498a9",
+      "title": "GGSIPU Assistant Professor Interview Schedule 2026 Out - Download USLA & USHSS Eligible List PDF",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/ggsipu-assistant-professor-interview-schedule-2026-3095439",
+      "published": "2026-12-31T04:06:05+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "efe8b746f8eb32db",
+      "title": "KGMU Project Research Scientist I Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/kgmu-project-research-scientist-i-non-medical-recruitment-2026-3091743",
+      "published": "2026-12-31T04:05:00+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "7e24f77fe8fe9f75",
+      "title": "IICA Research Associate (RBI Research Chair) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iica-research-associate-rbi-research-chair-recruitment-2026-3091863",
+      "published": "2026-12-31T04:03:14+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "e5692496a91dfd20",
+      "title": "WBSEDCL Interview Admit Card 2026 Out - Download Assistant Manager & Junior Engineer E-Admit Card",
+      "category": "Admit Card",
+      "url": "https://www.freejobalert.com/articles/wbsedcl-assistant-manager-interview-admit-card-2026-3095438",
+      "published": "2026-12-31T04:02:24+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "ff4922a8eed28da5",
+      "title": "APPSC CCE Mains Exam Date 2026 Out - Check Exam Schedule PDF",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/appsc-cce-mains-cce-daf-exam-date-2026-3095437",
+      "published": "2026-12-31T04:00:49+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "fdea5eaaf5da7365",
+      "title": "OSSSC Pharmacy Officer Recruitment 2026 – Apply Online for 1108 Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/osssc-pharmacy-officer-recruitment-2026-3095364",
+      "published": "2026-12-31T04:00:09+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "9fb5352e2d563a55",
+      "title": "Principal District Court, Vizianagaram Special Judicial Magistrate of II Class Recruitment 2026 – Apply Offline",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/principal-district-court-vizianagaram-special-recruitment-2026-3092737",
+      "published": "2026-12-31T03:59:56+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "0afb17fd3da83111",
+      "title": "TPSC Assistant Technical Officer Exam Date 2026 Out - Check Written Exam Schedule & Venue PDF",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/tpsc-assistant-technical-officer-exam-date-2026-3095436",
+      "published": "2026-12-31T03:59:54+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "163c3ad19a9bcf46",
+      "title": "UPSSSC Pharmacist DV Notice 2026 Out - Check Document Verification Dates at upsssc.gov.in",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/upsssc-pharmacist-dv-notice-2026-3095435",
+      "published": "2026-12-31T03:58:49+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "f024c7fb90a04876",
+      "title": "IIFT Corporate Relations & Placement Coordinator (Corporate Relations and Placement) Recruitment 2026 – Apply Online",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/iift-corporate-relations-placement-coordinator-recruitment-2026-3094001",
+      "published": "2026-12-31T03:58:20+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "9d20de91d4a9f398",
+      "title": "WB Police Rifleman Recruitment 2026-27 – Apply Online for 985 Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/wbprb-rifleman-recruitment-2026-3095394",
+      "published": "2026-12-31T03:57:45+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "3e0870803df332bb",
+      "title": "APPSC Answer Key 2026 Out - Download Assistant Professor & Lecturer Initial Key and Response Sheet",
+      "category": "Answer Key",
+      "url": "https://www.freejobalert.com/articles/appsc-assistant-professor-lecturer-answer-key-2026-3095434",
+      "published": "2026-12-31T03:57:08+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "ad6a13bd832630cd",
+      "title": "OPSC Lecturer Physical Education Admit Card 2026 Out - Download Admission Certificate Here",
+      "category": "Admit Card",
+      "url": "https://www.freejobalert.com/articles/opsc-lecturer-physical-education-admit-card-2026-3095433",
+      "published": "2026-12-31T03:56:39+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "b4780de4b5c2cc35",
+      "title": "District Health Society Vellore Recruitment 2026 – Apply Offline for 24 Dispenser, Health Inspector and More Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/district-health-society-vellore-recruitment-2026-dispenser-3094148",
+      "published": "2026-12-31T03:53:17+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "07ba414ae76c14af",
+      "title": "OSSC Junior Executive Assistant Recruitment 2026 – Apply Online for 128 Posts",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/ossc-recruitment-2026-junior-executive-assistant-3095410",
+      "published": "2026-12-31T03:51:51+00:00",
+      "source": "FreeJobAlert"
+    },
+    {
+      "id": "37da464a966de264",
+      "title": "RRB Group D Recruitment 2027 - 35,600 Level 1 Vacancies, Check Application Dates",
+      "category": "भर्ती नोटिफिकेशन",
+      "url": "https://www.freejobalert.com/articles/rrb-group-d-recruitment-2027-3094452",
+      "published": "2026-12-31T03:50:26+00:00",
+      "source": "FreeJobAlert"
+    },
     {
       "id": "88fbf0116bf39bc8",
       "title": "MPPSC Assistant Director Gramodyog Recruitment 2026 – Apply Online",
@@ -83,14 +883,6 @@
       "source": "FreeJobAlert"
     },
     {
-      "id": "07ba414ae76c14af",
-      "title": "OSSC Recruitment 2026 – Apply Online for 128 Junior Executive Assistant Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/ossc-recruitment-2026-junior-executive-assistant-3095410",
-      "published": "2026-12-30T16:40:41+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
       "id": "d955e5e34fe495db",
       "title": "Lucknow University Research Assistant Recruitment 2026 – Apply Online",
       "category": "भर्ती नोटिफिकेशन",
@@ -139,22 +931,6 @@
       "source": "FreeJobAlert"
     },
     {
-      "id": "238235a6fdefa61c",
-      "title": "WBPRB Constable Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/wbprb-constable-recruitment-2026-3095396",
-      "published": "2026-12-30T15:20:39+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "9d20de91d4a9f398",
-      "title": "WBPRB Rifleman Recruitment 2026 – Apply Online for 985 Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/wbprb-rifleman-recruitment-2026-3095394",
-      "published": "2026-12-30T15:11:19+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
       "id": "b29b06a19bbec59f",
       "title": "NaBFID Recruitment 2026 – Apply Online for 21 Analyst Posts",
       "category": "भर्ती नोटिफिकेशन",
@@ -176,14 +952,6 @@
       "category": "भर्ती नोटिफिकेशन",
       "url": "https://www.freejobalert.com/articles/cdpo-recruitment-2026-anganwadi-helper-anganwadi-worker-3095388",
       "published": "2026-12-30T15:01:13+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "503526b39f03b997",
-      "title": "WAPCOS Recruitment 2026 – Apply Online for 33 Civil Engineer, GIS Expert and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/wapcos-recruitment-2026-civil-engineer-gis-expert-3095386",
-      "published": "2026-12-30T15:00:44+00:00",
       "source": "FreeJobAlert"
     },
     {
@@ -235,14 +1003,6 @@
       "source": "FreeJobAlert"
     },
     {
-      "id": "b28b3389effdfd52",
-      "title": "OSSSC Recruitment 2026 – Apply Online for 1712 Junior Assistant Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/osssc-recruitment-2026-junior-assistant-3095372",
-      "published": "2026-12-30T14:50:27+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
       "id": "781e17b86b54eaf5",
       "title": "APHC Stenographer Grade III Recruitment 2026 – Apply Online for 113 Posts",
       "category": "भर्ती नोटिफिकेशन",
@@ -264,14 +1024,6 @@
       "category": "भर्ती नोटिफिकेशन",
       "url": "https://www.freejobalert.com/articles/kgmu-recruitment-2026-lab-assistant-data-entry-operator-3095366",
       "published": "2026-12-30T14:41:43+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "fdea5eaaf5da7365",
-      "title": "OSSSC Pharmacy Officer Recruitment 2026 – Apply Online for 1108 Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/osssc-pharmacy-officer-recruitment-2026-3095364",
-      "published": "2026-12-30T14:41:24+00:00",
       "source": "FreeJobAlert"
     },
     {
@@ -848,758 +1600,6 @@
       "category": "भर्ती नोटिफिकेशन",
       "url": "https://www.freejobalert.com/articles/iit-kharagpur-junior-research-fellow-recruitment-2026-3095246",
       "published": "2026-12-30T10:50:20+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "fd6f7fc137cde9b5",
-      "title": "IIT Kharagpur Project Assistant Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iit-kharagpur-project-assistant-recruitment-2026-3095244",
-      "published": "2026-12-30T10:50:10+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "a149cd8bb5cd3813",
-      "title": "KEA Teacher Recruitment 2026-27 – Apply Online for 187 Kannada Teacher, English Teacher and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/kea-recruitment-2026-kannada-teacher-english-teacher-3095242",
-      "published": "2026-12-30T10:44:43+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "fa118ee17dd6d7a1",
-      "title": "NDUAT Recruitment 2026 - Apply Offline for 12 Assistant Engineer, Security Officer and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/nduat-recruitment-2026-apply-offline-for-12-assistant-engineer-security-officer-and-more-posts-3070933",
-      "published": "2026-12-30T10:42:36+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "2f752e45f5d8567f",
-      "title": "IBSD Recruitment 2026 – Apply Online for 5 Scientist-C, Scientist-D and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/ibsd-recruitment-2026-scientist-c-scientist-d-3081529",
-      "published": "2026-12-30T10:40:30+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "cb69ff330d71a68d",
-      "title": "IIT Guwahati Intern Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iit-guwahati-intern-recruitment-2026-3095238",
-      "published": "2026-12-30T10:40:26+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "3a265d8967e48587",
-      "title": "HPRCA Assistant Lecturer Recruitment 2027 – 40 Posts, Apply by 3 Feb",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/hprca-assistant-lecturer-recruitment-2027-3095236",
-      "published": "2026-12-30T10:37:32+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "fbe84feba3d70e58",
-      "title": "SVIMS Recruitment 2026 – Walkin for 8 Drivers, DEO and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/svims-recruitment-2026-drivers-deo-mammography-technician-3095233",
-      "published": "2026-12-30T10:31:20+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "fb0c2806afca1159",
-      "title": "IIT Guwahati Project Technician (Electronics and Electrical Engineering) Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iit-guwahati-project-technician-electronics-recruitment-2026-3095231",
-      "published": "2026-12-30T10:30:53+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "5d82a95210afeb8d",
-      "title": "Jadavpur University Project Associate II Recruitment 2026 – Walkin",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/jadavpur-university-project-associate-ii-recruitment-2026-3095229",
-      "published": "2026-12-30T10:30:46+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "bf85714e83d9ec5d",
-      "title": "Punjabi University M.Sc. Mathematics (A.M.C) & Food and Nutrition Sem-II Result 2026 Out - Check Online @ results.pupexamination.ac.in",
-      "category": "सरकारी परिणाम",
-      "url": "https://www.freejobalert.com/articles/pup-m-sc-sem-ii-result-2026-3095227",
-      "published": "2026-12-30T10:29:22+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "8f0a9336edc1f885",
-      "title": "University of Mumbai B.A/M.A Five Year Integrated Course (Pali) Sem-IX Revised CBCS Result 2026 Out - Check Online @ mumresults.in",
-      "category": "सरकारी परिणाम",
-      "url": "https://www.freejobalert.com/articles/mu-ba-ma-pali-sem-ix-result-2026-3095226",
-      "published": "2026-12-30T10:29:00+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "9a6db5c34632691d",
-      "title": "CBPBU Supplementary Ph.D. Course Work Admit Card 2026 Out",
-      "category": "Admit Card",
-      "url": "https://www.freejobalert.com/articles/cbpbu-supplementary-ph-d-course-work-admit-card-2026-3095225",
-      "published": "2026-12-30T10:28:23+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "3fc852f2e7084b53",
-      "title": "Purulia CMOH DV Schedule 2026 Out - Download Pharmacist (RBSK) & Pharmacist (NUHM) List PDF",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/purulia-cmoh-pharmacist-dv-schedule-2026-3095224",
-      "published": "2026-12-30T10:26:33+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "e999247ece25ea8b",
-      "title": "VNSGU Non Teaching Result 2026 Out - Download Assistant Librarian, Technical Assistant & Other Posts PDF",
-      "category": "सरकारी परिणाम",
-      "url": "https://www.freejobalert.com/articles/vnsgu-non-teaching-assistant-librarian-result-2026-3095223",
-      "published": "2026-12-30T10:25:59+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "3a43b33ec35ef034",
-      "title": "GPSC District Malaria Officer Interview Schedule 2026 Out - Download Phase 1 Programme PDF",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/gpsc-district-malaria-officer-interview-schedule-2026-3095222",
-      "published": "2026-12-30T10:25:12+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "334d99d5c734b15d",
-      "title": "Sukma NHM CHO Final Merit List 2026 Out - Download Community Health Officer, Nursing Officer & Other Posts PDF",
-      "category": "सरकारी परिणाम",
-      "url": "https://www.freejobalert.com/articles/sukma-nhm-nursing-officer-final-merit-list-2026-3095221",
-      "published": "2026-12-30T10:24:16+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "e2569c1d143032bf",
-      "title": "TN DMA Sanitary Inspector Revised Counselling Schedule 2026 Out - Download Corrigendum PDF",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/tn-dma-sanitary-inspector-revised-counselling-schedule-2026-3095220",
-      "published": "2026-12-30T10:23:17+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "1657f2d69ef0a9cb",
-      "title": "SSC WR Junior Chemist Eligible List 2026 Out - Download Provisionally Eligible & Final Rejection List PDF",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/ssc-wr-junior-chemist-eligible-list-2026-3095219",
-      "published": "2026-12-30T10:22:44+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "a2e912a6c12afbcd",
-      "title": "KEA RTO Motor Vehicle Inspector Syllabus 2026 Out - Download RPC & KK Cadre PDF",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/kea-rto-motor-vehicle-inspector-syllabus-3095218",
-      "published": "2026-12-30T10:22:01+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "287d205ae540ca92",
-      "title": "CGPSC State Service Exam Interview Schedule 2026 Out - Download DV & Interview Date PDF",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/cgpsc-state-service-exam-interview-schedule-2026-3095217",
-      "published": "2026-12-30T10:21:04+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "29ee4db5de8aa4e7",
-      "title": "UPBDMFR Economics and Statistics Officer Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/upbdmfr-economics-and-statistics-officer-recruitment-2026-3095216",
-      "published": "2026-12-30T10:20:46+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "2b669312c749cbe6",
-      "title": "BMC Recruitment 2026 – Apply Offline for 2 Registrar, House Officer Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/bmc-recruitment-2026-registrar-house-officer-3095214",
-      "published": "2026-12-30T10:20:26+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "dc0885d3a32928e9",
-      "title": "CGPSC State Service Interview Call Letter 2026 Out - Download SSE 2025 Call Letter and Proformas",
-      "category": "Admit Card",
-      "url": "https://www.freejobalert.com/articles/cgpsc-state-service-interview-call-letter-2026-3095212",
-      "published": "2026-12-30T10:20:07+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "8b4d1da6c0bf0968",
-      "title": "CGPSC State Service Exam Interview Notice 2026 Out - Download DV & Interview Notification PDF",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/cgpsc-state-service-exam-interview-notice-2026-3095211",
-      "published": "2026-12-30T10:19:33+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "d2bbf1b6361cc417",
-      "title": "Palamuru University MCA 4th Semester Regular and 2nd Semester Backlog Result 2026 Out - Check Online @ results.palamuruuniversity.com",
-      "category": "सरकारी परिणाम",
-      "url": "https://www.freejobalert.com/articles/palamuru-university-mca-4th-sem-result-2026-3095210",
-      "published": "2026-12-30T10:15:36+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "e2166187ea0b7f85",
-      "title": "UKPSC AE, JE Recruitment 2027 - Apply Online for 487 Assistant Engineer and Junior Engineer Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/ukpsc-ae-je-recruitment-2027-3095209",
-      "published": "2026-12-30T10:14:48+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "6f5f70fc40d27133",
-      "title": "RIE Nellore Recruitment 2026 – Walkin for 3 Assistant Professor, Assistant Librarian Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/rie-nellore-recruitment-2026-assistant-professor-and-assistant-3095208",
-      "published": "2026-12-30T10:10:57+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "1880669d4664c2e1",
-      "title": "ACTREC Project Technical Support - I Recruitment 2026 – Walk-in",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/actrec-project-technical-support-i-recruitment-2026-3095206",
-      "published": "2026-12-30T10:10:42+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "0808053267a03b91",
-      "title": "ACTREC Junior Research Fellow Recruitment 2026 – Walk-in",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/actrec-junior-research-fellow-recruitment-2026-3095204",
-      "published": "2026-12-30T10:10:27+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "249066c6e4582f98",
-      "title": "GPSC Interview Schedule 2026 Out - Download Assistant Engineer, Deputy Executive Engineer & Other Posts PDF",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/gpsc-assistant-engineer-class-ii-interview-schedule-advt-81-2026-3095202",
-      "published": "2026-12-30T10:09:17+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "0f8b6c5ef4954ec6",
-      "title": "Mumbai Police Constable Provisional Selection List 2026 Out - Download Bharti 2024-25 PDF",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/mumbai-police-constable-provisional-selection-list-2026-3095201",
-      "published": "2026-12-30T10:08:20+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "b0c738e5ba0c8cfb",
-      "title": "BSAEU Result 2026 Out - Check B.Ed and M.Ed Results",
-      "category": "सरकारी परिणाम",
-      "url": "https://www.freejobalert.com/articles/bsaeu-result-2026-out-check-bed-and-med-results-3095200",
-      "published": "2026-12-30T10:06:45+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "5b439fe3263172bd",
-      "title": "RIPANS Recruitment 2026 – Apply Online for 14 Professor, Associate Professor and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/ripans-recruitment-2026-professor-associate-professor-3095199",
-      "published": "2026-12-30T10:00:55+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "e958916debe61326",
-      "title": "IIM Kozhikode Support Engineer Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iim-kozhikode-support-engineer-it-recruitment-2026-3095197",
-      "published": "2026-12-30T10:00:32+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "feab0791e7609f94",
-      "title": "RRB Technician Grade 3 Cut Off 2026 Out - Check Zone-Wise Marks",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/rrb-technician-grade-3-cut-off-2026-3095195",
-      "published": "2026-12-30T09:57:10+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "cc3eb64768a4a2e8",
-      "title": "JIPMER Assistant Professor Recruitment 2027 – Apply Online for 40 Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/jipmer-assistant-professor-recruitment-2027-3095073",
-      "published": "2026-12-30T09:56:03+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "45f7717238bba663",
-      "title": "IIT Delhi Research Associate (Physics) Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iit-delhi-research-associate-physics-recruitment-2026-3095194",
-      "published": "2026-12-30T09:50:31+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "8e7593d762a41e29",
-      "title": "HSFDC Accountant Recruitment 2026 – Apply Offline for 10 Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/hsfdc-accountant-recruitment-2026-3095192",
-      "published": "2026-12-30T09:50:23+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "68cea21c0bbcc05c",
-      "title": "LIC HFL Junior Assistant Recruitment 2026 – Apply Online for 16 Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/lic-hfl-junior-assistant-recruitment-2026-3094354",
-      "published": "2026-12-30T09:38:32+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "3f5c8762418030f5",
-      "title": "RRC SER Apprentice Recruitment 2027 - Apply Online 3565 Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/rrc-ser-apprentice-recruitment-2027-3095059",
-      "published": "2026-12-30T09:37:20+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "5dd376c7f5c63151",
-      "title": "NIHE Junior Project Fellow (JPF) Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/nihe-junior-project-fellow-jpf-recruitment-2026-3095190",
-      "published": "2026-12-30T09:30:57+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "7381bbdb494309d1",
-      "title": "GSDMA District Project Officer Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/gsdma-district-project-officer-dpo-recruitment-2026-3095188",
-      "published": "2026-12-30T09:30:48+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "f506da3b058b8601",
-      "title": "CHF CAU Medical Officer Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/chf-cau-medical-officer-recruitment-2026-3095186",
-      "published": "2026-12-30T09:20:35+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "4b164d57db0fe761",
-      "title": "DHFWS Peer Supporter Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/dhfws-recruitment-2026-peer-supporter-3095184",
-      "published": "2026-12-30T09:20:25+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "26d7a5b7b31e690e",
-      "title": "Bharathiar University Project Assistant (Microbial Biotechnology) Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/bharathiar-university-project-assistant-microbial-recruitment-2026-3095182",
-      "published": "2026-12-30T09:10:27+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "39ee4b5a4568ca1d",
-      "title": "Women and Child Development Department, Durg Recruitment 2026 – Apply Offline for 10 Cook, Counselor and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/women-and-child-development-department-durg-recruitment-2026-cook-3095180",
-      "published": "2026-12-30T09:01:10+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "80c39fb8a19f6422",
-      "title": "MCD GLMH Recruitment 2026 – Walkin for 9 Senior Resident Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/mcd-glmh-recruitment-2026-senior-resident-3095178",
-      "published": "2026-12-30T09:00:49+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "2bd22151c180b747",
-      "title": "OHPC Medical Officer Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/ohpc-medical-officer-recruitment-2026-3095176",
-      "published": "2026-12-30T08:50:29+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "abd60b337dbf0e60",
-      "title": "Special HTET Exam Date 2026 Out - Check Level I, II & III Schedule PDF at bseh.org.in",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/special-htet-exam-date-2026-3095174",
-      "published": "2026-12-30T08:33:38+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "6a6c930747881ec8",
-      "title": "RRB ALP CBT 1 Cut Off 2026 Out - Check Zone-Wise Marks",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/rrb-alp-cbt-1-cut-off-2026-3095173",
-      "published": "2026-12-30T08:32:13+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "24feae8b7c434ccf",
-      "title": "IIT Indore Project Technical Support III Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iit-indore-project-technical-support-iii-recruitment-2026-3095171",
-      "published": "2026-12-30T08:22:27+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "f869561692252970",
-      "title": "IIT Guwahati Assistant Project Engineer (Civil Engineering) Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iit-guwahati-assistant-project-engineer-civil-recruitment-2026-3095169",
-      "published": "2026-12-30T08:22:02+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "1e4760354574bf1d",
-      "title": "JNMC AMU Recruitment 2026 – Apply Online for 3 Senior Resident Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/jnmc-amu-recruitment-2026-senior-resident-3095167",
-      "published": "2026-12-30T08:21:28+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "4a79db35ba405104",
-      "title": "Chief Medical and Health Officer Korea Recruitment 2026 – Walkin for 2 Gynaecologist, Medical Officer Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/chief-medical-and-health-officer-korea-recruitment-2026-gynaecologist-3095165",
-      "published": "2026-12-30T08:21:19+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "b2900c8daaefc44b",
-      "title": "District Health Society, Tiruchirappalli Occupational Therapist Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/district-health-society-tiruchirappalli-occupational-recruitment-2026-3095163",
-      "published": "2026-12-30T08:20:35+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "7dbdc7e988b03f6a",
-      "title": "Nainital Bank Advisor - IT Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/nainital-bank-advisor-it-on-contract-recruitment-2026-3095049",
-      "published": "2026-12-30T00:10:28+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "2bfa0bed0cfe936f",
-      "title": "AIIMS New Delhi Project Research Scientist I (Radiation Oncology) Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/aiims-new-delhi-project-research-scientist-i-medical-recruitment-2026-3095047",
-      "published": "2026-12-30T00:01:18+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "5178a52703182295",
-      "title": "Nainital Bank Advisor - STC Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/nainital-bank-advisor-stc-on-contract-recruitment-2026-3095045",
-      "published": "2026-12-30T00:01:05+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "d9bfa1d008cd8c00",
-      "title": "Nainital Bank HR Advisor Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/nainital-bank-hr-advisor-on-contract-recruitment-2026-3095043",
-      "published": "2026-12-30T00:00:47+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "7bd3c8d2b9ced918",
-      "title": "KRCL Chief Operations Manager Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/krcl-chief-operations-manager-com-recruitment-2026-3095041",
-      "published": "2026-12-29T22:00:21+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "dd7e61b322f34019",
-      "title": "RCM Bhavnagar Monitoring & Evaluation Expert Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/rcm-bhavnagar-monitoring-evaluation-expert-recruitment-2026-3095039",
-      "published": "2026-12-29T19:10:29+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "1802e08888061679",
-      "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/kea-motor-vehicle-inspector-recruitment-2026-3095037",
-      "published": "2026-12-29T18:10:39+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "826758040dbf1f5c",
-      "title": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/jut-ciie-deputy-chief-executive-officer-dy-ceo-recruitment-2026-3095035",
-      "published": "2026-12-29T18:10:23+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "0c2c911c7b41298b",
-      "title": "KVK Kumher Technology Agent Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/kvk-kumher-technology-agent-recruitment-2026-3095033",
-      "published": "2026-12-29T17:10:42+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "86a3c8dd80446eef",
-      "title": "TMC Project Technical Support II Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/tmc-project-technical-support-ii-recruitment-2026-3095031",
-      "published": "2026-12-29T16:31:23+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "e4c75ca6a172f9a8",
-      "title": "IIT Kharagpur Recruitment 2026 – Apply Online for 78 Junior Executive, Junior Accounts Officer and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iit-kharagpur-recruitment-2026-junior-executive-3095029",
-      "published": "2026-12-29T16:30:56+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "d0fe366c43fc91fe",
-      "title": "Kudumbashree Alappuzha Service Provider Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/kudumbashree-alappuzha-service-provider-recruitment-2026-3095027",
-      "published": "2026-12-29T16:30:45+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "be94780c07954dda",
-      "title": "TMH IT Technical Engineer Recruitment 2026 – Walkin",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/tmh-it-technical-engineer-recruitment-2026-3095025",
-      "published": "2026-12-29T16:20:23+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "da3c7f5aece37eeb",
-      "title": "ILBS Project Technical Support III (Molecular and Cellular Medicine) Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/ilbs-project-technical-support-iii-recruitment-2026-3095023",
-      "published": "2026-12-29T16:10:53+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "72ef642d9d3e7255",
-      "title": "ARTPPG State Information Commissioner Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/artppg-state-information-commissioner-recruitment-2026-3095021",
-      "published": "2026-12-29T16:10:44+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "b44509d550bcdac1",
-      "title": "Nagaland University Project Associate I Recruitment 2026 – Walkin",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/nagaland-university-project-associate-i-pa-i-recruitment-2026-3095019",
-      "published": "2026-12-29T16:10:21+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "b3de9cc0d4c7e6b7",
-      "title": "IIIT Kota Medical Officer Recruitment 2026 – Walkin",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iiit-kota-medical-officer-on-contract-recruitment-2026-3095017",
-      "published": "2026-12-29T16:01:15+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "d8464f484d1648b9",
-      "title": "JIPMER Recruitment 2026 – Apply Online for 2 Project Technical Support and Dietician Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/jipmer-recruitment-2026-project-technical-support-and-dietician-3095015",
-      "published": "2026-12-29T16:01:02+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "ae78aa49048cb0b6",
-      "title": "SJHIFM District Field Associates Recruitment 2026 – Apply Online for 23 Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/sjhifm-district-field-associates-recruitment-2026-3095013",
-      "published": "2026-12-29T15:30:42+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "de6bf3b07ea0dec6",
-      "title": "SJHIFM Recruitment 2026 – Apply Online for 26 Interns, Research Assistant and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/sjhifm-recruitment-2026-interns-research-assistant-3095011",
-      "published": "2026-12-29T15:30:23+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "8fbcacc4b30c00fb",
-      "title": "IISER Bhopal Institute Post-Doctoral Fellow (Electrical Engineering and Computer Science) Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iiser-bhopal-institute-post-doctoral-fellow-ipdf-recruitment-2026-3095009",
-      "published": "2026-12-29T15:10:54+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "c48dfc0f142e62b7",
-      "title": "CMO Ghazipur Recruitment 2026 – Apply Offline for 57 ASHA and Urban ASHA Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/cmo-ghazipur-recruitment-2026-asha-and-urban-asha-3095007",
-      "published": "2026-12-29T15:10:42+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "f20ebd833dae4b0b",
-      "title": "ICAR-SBI Young Professional I Recruitment 2026 – Walkin",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/icar-sbi-young-professional-i-recruitment-2026-3095005",
-      "published": "2026-12-29T15:10:30+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "0c77eb0ee69d770b",
-      "title": "Pudukkottai Forest Department Recruitment 2026 – Apply Online for Intern / Naturalist Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/pudukkottai-forest-department-intern-naturalist-recruitment-2026-3095003",
-      "published": "2026-12-29T15:00:30+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "dc032b54a0c977a7",
-      "title": "MTR Veterinary Doctor Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/mtr-veterinary-doctor-recruitment-2026-3095001",
-      "published": "2026-12-29T14:50:40+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "7b2e1631cd345d38",
-      "title": "ICAR-IISS Young Professional-II Recruitment 2026 – Walk-in",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/icar-iiss-young-professional-ii-recruitment-2026-3094999",
-      "published": "2026-12-29T14:50:18+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "bb73b2c0b934e007",
-      "title": "KNU Guest Lecturer Recruitment 2026 – Walkin",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/knu-guest-lecturer-law-recruitment-2026-3094997",
-      "published": "2026-12-29T14:40:21+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "bf59dbdeedf01f50",
-      "title": "GUDM Water Supply and Sewerage Expert Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/gudm-water-supply-and-sewerage-expert-recruitment-2026-3094995",
-      "published": "2026-12-29T14:30:23+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "ba62462bb4bbef80",
-      "title": "CSIR-CMERI CoEFM Project Assistant – II Recruitment 2026 – Walkin",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/csir-cmeri-coefm-project-assistant-ii-recruitment-2026-3094993",
-      "published": "2026-12-29T14:21:34+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "ec5ad1bbff6c73a3",
-      "title": "SJU Recruitment 2026 – Apply Online for 3 Office Assistant, Physics Lab Assistant and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/sju-recruitment-2026-office-assistant-physics-lab-assistant-3094991",
-      "published": "2026-12-29T14:21:02+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "75a824731fe42537",
-      "title": "Panchayat Samiti Boudh Jogana Sahayaka Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/panchayat-samiti-boudh-jogana-sahayaka-supply-recruitment-2026-3094989",
-      "published": "2026-12-29T14:20:48+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "90dd0d9c705391dd",
-      "title": "GUDM MIS support team member Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/gudm-mis-support-team-member-recruitment-2026-3094987",
-      "published": "2026-12-29T14:20:33+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "d7973e5071a076f8",
-      "title": "Nagarkurnool District Recruitment 2026 – Apply Offline for 21 Typist, Sweeper and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/nagarkurnool-district-recruitment-2026-typist-sweeper-cook-3094985",
-      "published": "2026-12-29T14:10:36+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "9b967deb6d9818f8",
-      "title": "Kirti College of Law Recruitment 2026 – Apply Offline for 37 Clerk cum Typist, Peon and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/kirti-college-of-law-recruitment-2026-clerk-cum-typist-peon-3094983",
-      "published": "2026-12-29T14:00:53+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "f4fcd9e4f4dd8d04",
-      "title": "MPPGCL Recruitment 2026 – Apply Online for 375 Office Assistant, Junior Stenographer and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/mppgcl-recruitment-2026-office-assistant-junior-stenographer-3094981",
-      "published": "2026-12-29T14:00:35+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "e097b962388c4de4",
-      "title": "IIPA Research Officer (Centre for Urban Studies) Recruitment 2026 – Apply Online",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/iipa-research-officer-municipal-accounting-recruitment-2026-3094979",
-      "published": "2026-12-29T14:00:18+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "124942f651c7c5b0",
-      "title": "Minority Development Department, Maharashtra Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/minority-development-department-maharashtra-deputy-recruitment-2026-3094977",
-      "published": "2026-12-29T13:50:52+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "527cdcc4cd5592f6",
-      "title": "CRIS Recruitment 2026 – Apply Offline for Project Officer / Official Language Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/cris-project-officer-official-language-recruitment-2026-3094975",
-      "published": "2026-12-29T13:50:27+00:00",
-      "source": "FreeJobAlert"
-    },
-    {
-      "id": "100ea6e5ba969be6",
-      "title": "Collector and District Magistrate Panchmahal Recruitment 2026 – Apply Offline for 10 Additional Public Prosecutor and More Posts",
-      "category": "भर्ती नोटिफिकेशन",
-      "url": "https://www.freejobalert.com/articles/collector-and-district-magistrate-panchmahal-recruitment-2026-3094973",
-      "published": "2026-12-29T13:40:58+00:00",
       "source": "FreeJobAlert"
     }
   ]
